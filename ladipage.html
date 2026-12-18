@@ -552,7 +552,7 @@ body.lock { overflow: hidden; }
       <div class="pcard-in">
         <div class="ptop"><span class="pchip">Render AI</span><span class="once">โอนเงิน หรือ COD</span></div>
         <div class="pline"><span class="num" data-to="999">999</span><span class="unit">บาท</span></div>
-        <div class="pmeta"><span>✓ <s>1,998฿</s> ลด 50% · 999฿ <b>ปลั๊กอิน SketchUp + เว็บแอป ใช้คู่กันได้</b></span><span>✓ <b>เรนเดอร์ผ่าน Google Flow</b> ด้วยบัญชี Google ของคุณเอง ไม่ต้องซื้อเครดิต</span><span>✓ โอนเงิน หรือ เก็บเงินปลายทาง (COD)</span></div>
+        <div class="pmeta"><span>✓ <s>1,998฿</s> ลด 50% · <b>โอนเงิน 999฿</b> รับลิงก์ติดตั้งทันที</span><span>✓ <b>แพ็ก USB 1,200฿</b> ส่งถึงบ้าน เก็บเงินปลายทาง (COD)</span><span>✓ <b>เรนเดอร์ผ่าน Google Flow</b> ด้วยบัญชี Google ของคุณเอง ไม่ต้องซื้อเครดิต</span><span>✓ เรนเดอร์ไม่ใช้เครดิต · ปลั๊กอิน SketchUp + เว็บแอป</span></div>
       </div>
     </div>
     <h1 class="htitle"><span class="k">RENDER AI</span> เปลี่ยนแปลน 2D<br>เป็นภาพสวยทุกห้อง <span class="yr">ไม่ใช้เครดิต</span><br><span class="for">ลงสีแปลน วาดผนัง วางกล้อง แล้วกดเรนเดอร์ ได้ภาพครบทุกมุมที่วางไว้</span></h1>
@@ -576,11 +576,16 @@ body.lock { overflow: hidden; }
       <div class="pkgs">
         <label class="pkg" for="pkg-cai">
           <input type="radio" id="pkg-cai" name="pkg" value="cai" checked>
-          <span><b>Archvault Render AI<i class="badge">ลด 50%</i></b><small><b>ลิงก์ติดตั้ง + วิดีโอสอน · ทีมงานช่วยติดตั้งทาง LINE</b></small></span>
+          <span><b>แพ็กโอนเงิน<i class="badge">ลด 50%</i></b><small><b>โอนเงิน 999฿ รับลิงก์ติดตั้งทันที + วิดีโอสอน</b></small></span>
           <span class="p"><s class="was">1,998฿</s>999฿</span>
         </label>
+        <label class="pkg" for="pkg-vip">
+          <input type="radio" id="pkg-vip" name="pkg" value="vip">
+          <span><b>แพ็ก USB · COD</b><small><b>ส่ง USB ถึงบ้าน รับของแล้วค่อยจ่าย + ทีมงานช่วยติดตั้ง</b></small></span>
+          <span class="p">1,200฿</span>
+        </label>
       </div>
-      <div class="pays" role="radiogroup" aria-label="วิธีชำระเงิน">
+      <div class="pays" role="radiogroup" aria-label="วิธีชำระเงิน" hidden>
         <label class="pay"><input type="radio" name="pay" value="โอนเงิน" checked><span>โอนเงิน</span></label>
         <label class="pay"><input type="radio" name="pay" value="COD"><span>เก็บเงินปลายทาง (COD)</span></label>
       </div>
@@ -621,8 +626,8 @@ body.lock { overflow: hidden; }
       <p class="ty-stat" id="ty-stat" role="status"><i></i><span>กำลังส่งคำสั่งซื้อถึงร้าน…</span></p>
       <ol class="ty-steps">
         <li><div><b>ทัก LINE ส่งรหัสคำสั่งซื้อ</b>ยืนยันแพ็กและวิธีชำระเงิน (โอนเงิน / COD)</div></li>
-        <li><div><b>รับลิงก์ติดตั้ง</b>โอนแล้วรับลิงก์ติดตั้งทันที + วิดีโอสอนใช้งาน · ทีมงานช่วยติดตั้งทาง LINE</div></li>
-        <li><div><b>เลือก COD ส่ง USB ถึงบ้าน</b>แจ้งเลขพัสดุให้ทาง LINE · โทรยืนยันที่เบอร์ <span id="ty-phone" class="lineid"></span></div></li>
+        <li><div><b>รับลิงก์ติดตั้ง</b>แพ็ก 999฿ โอนแล้วรับลิงก์ติดตั้งทันที · ทีมงานช่วยติดตั้งทาง LINE</div></li>
+        <li><div><b>แพ็ก 1,200฿ ส่ง USB ถึงบ้าน (COD)</b>แจ้งเลขพัสดุให้ทาง LINE · โทรยืนยันที่เบอร์ <span id="ty-phone" class="lineid"></span></div></li>
       </ol>
       <div class="ty-line">
         <b>ขั้นตอนต่อไป: ส่งรหัสคำสั่งซื้อทาง LINE</b>
@@ -744,7 +749,7 @@ body.lock { overflow: hidden; }
       <tr><td>ภาษา</td><td>ไทย · อังกฤษ · ลาว · เขมร · อินโดนีเซีย · ฟิลิปปินส์ · เวียดนาม</td></tr>
       <tr><td>เข้าสู่ระบบ</td><td>ด้วยเบอร์โทรศัพท์</td></tr>
       <tr><td>เครื่อง</td><td>ไม่ต้องใช้การ์ดจอแรง โน้ตบุ๊กทั่วไปก็ใช้ได้</td></tr>
-      <tr><td>ชำระเงิน</td><td>โอนเงิน หรือ เก็บเงินปลายทาง (COD)</td></tr>
+      <tr><td>ราคา</td><td>โอนเงิน 999฿ (ลิงก์ติดตั้ง) · USB 1,200฿ เก็บเงินปลายทาง</td></tr>
     </tbody></table>
   </section>
 
@@ -752,7 +757,7 @@ body.lock { overflow: hidden; }
     <div class="blk-title"><span class="tag">A-07</span><h2>สั่งซื้อง่าย 3 ขั้นตอน</h2></div>
     <div class="steps">
       <div class="step"><i>1</i><div><b>กรอกฟอร์มสั่งซื้อ</b><p>ชื่อ เบอร์โทร และที่อยู่จัดส่ง</p></div></div>
-      <div class="step"><i>2</i><div><b>ทีมงานติดต่อกลับ</b><p>ยืนยันทาง LINE · โอนเงินรับลิงก์ติดตั้งทันที หรือเลือก COD</p></div></div>
+      <div class="step"><i>2</i><div><b>ทีมงานติดต่อกลับ</b><p>ยืนยันทาง LINE · โอนเงิน 999฿ รับลิงก์ทันที หรือ USB 1,200฿ เก็บเงินปลายทาง</p></div></div>
       <div class="step"><i>3</i><div><b>ใช้งานได้ทันที</b><p>ติดตรงไหนทัก LINE ทีมงานช่วยดูให้</p></div></div>
     </div>
   </section>
@@ -764,7 +769,7 @@ body.lock { overflow: hidden; }
       <details><summary>ต้องมีโมเดล 3D ก่อนไหม</summary><p>ไม่ต้อง เริ่มจากรูปแปลน 2D ได้เลย โปรแกรมสร้างกล่องห้องจากผนังที่วาดให้</p></details>
       <details><summary>ภาพที่ได้ตรงกับแปลนแค่ไหน</summary><p>ตำแหน่งผนัง ประตู และหน้าต่างมาจากที่คุณวาด ยิ่งวาดตามแปลนละเอียด ภาพยิ่งตรง</p></details>
       <details><summary>ติดตั้งยากไหม</summary><p>รันไฟล์ติดตั้ง กรอกเบอร์โทร โปรแกรมติดตั้งเข้า SketchUp และตั้งภาษาให้เอง ถ้าติดตรงไหนทักทีมงานทาง LINE</p></details>
-      <details><summary>ชำระเงินแบบไหนได้บ้าง</summary><p>โอนเงินผ่านบัญชี หรือเลือกเก็บเงินปลายทาง (COD) รับของแล้วค่อยชำระได้</p></details>
+      <details><summary>ชำระเงินแบบไหนได้บ้าง</summary><p>โอนเงิน 999฿ รับลิงก์ติดตั้งทันที หรือเลือกแพ็ก USB 1,200฿ ส่งถึงบ้าน รับของแล้วค่อยจ่าย (COD)</p></details>
     </div>
   </section>
 
@@ -852,7 +857,7 @@ body.lock { overflow: hidden; }
     const v = (id) => document.getElementById(id).value.trim();
     const mark = (fid, bad) => { const f = document.getElementById(fid); f.classList.toggle("bad", bad); f.querySelector(".err").hidden = !bad; };
     let orderText = "";
-    const P = { cai: { name: "Archvault Render AI (ลิงก์ติดตั้ง + วิดีโอสอน)", price: 999, note: "โอนเงินรับลิงก์ติดตั้งทันที · COD ส่ง USB ถึงบ้าน", sheet: "Render AI 999" } };
+    const P = { cai: { name: "Archvault Render AI · แพ็กโอนเงิน (ลิงก์ติดตั้ง)", price: 999, note: "โอนเงิน 999฿ รับลิงก์ติดตั้งทันที", sheet: "Render AI 999 CK link" }, vip: { name: "Archvault Render AI · แพ็ก USB (COD)", price: 1200, note: "ส่ง USB ถึงบ้าน เก็บเงินปลายทาง", sheet: "Render AI 1200 USB COD" } };document.querySelectorAll('input[name="pkg"]').forEach((x) => x.addEventListener("change", () => { const c = document.querySelector('input[name="pay"][value="' + (x.value === "vip" ? "COD" : "โอนเงิน") + '"]'); if (c && x.checked) c.checked = true; }));
     const pay = () => (document.querySelector('input[name="pay"]:checked') || {}).value || "โอนเงิน";
     const pkg = () => document.querySelector('input[name="pkg"]:checked').value;
     const syncPkg = () => {
