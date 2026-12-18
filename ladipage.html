@@ -1,335 +1,965 @@
 <!doctype html>
 <html lang="th">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta property="og:title" content="Archvault Render AI · แปลน 2D เป็นภาพทุกห้อง">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+if(!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){fbq('init','868253372537108');fbq('track','PageView');}
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=868253372537108&ev=PageView&noscript=1" alt=""></noscript>
+<title>Archvault Render AI · แปลน 2D เป็นภาพสวยทุกห้อง · ไม่ใช้เครดิต · 999฿</title>
+<meta name="description" content="ส่งแปลน 2D เข้าโปรแกรม วาดผนัง วางกล้อง แล้วเรนเดอร์ภาพทุกห้องผ่าน Google Flow ด้วยบัญชี Google ของคุณเอง ไม่ต้องซื้อเครดิต ไม่ต้องขึ้นโมเดลทั้งหลัง">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="product">
+<meta property="og:locale" content="th_TH">
+<meta property="og:title" content="Archvault Render AI · แปลน 2D เป็นภาพสวยทุกห้อง · ไม่ใช้เครดิต · 999฿">
+<meta property="og:description" content="ส่งแปลน 2D เข้าโปรแกรม วาดผนัง วางกล้อง แล้วเรนเดอร์ภาพทุกห้องผ่าน Google Flow ด้วยบัญชี Google ของคุณเอง ไม่ต้องซื้อเครดิต ไม่ต้องขึ้นโมเดลทั้งหลัง">
 <meta property="og:image" content="https://toan99832000-maker.github.io/renderai-th/assets/r1.jpg">
-<title>Archvault Render AI · แปลน 2D เป็นภาพทุกห้อง ไม่ใช้เครดิต</title>
-<meta name="description" content="ส่งแปลน 2D เข้าโปรแกรม วาดผนัง วางกล้อง แล้วเรนเดอร์ภาพทุกห้องผ่าน Google Flow ด้วยบัญชี Google ของคุณเอง" />
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Archvault Render AI · แปลน 2D เป็นภาพสวยทุกห้อง · ไม่ใช้เครดิต · 999฿">
+<meta name="twitter:description" content="ส่งแปลน 2D เข้าโปรแกรม วาดผนัง วางกล้อง แล้วเรนเดอร์ภาพทุกห้องผ่าน Google Flow ด้วยบัญชี Google ของคุณเอง ไม่ต้องซื้อเครดิต ไม่ต้องขึ้นโมเดลทั้งหลัง">
+<meta name="twitter:image" content="https://toan99832000-maker.github.io/renderai-th/assets/r1.jpg">
+<meta name="theme-color" content="#08090a">
+<link rel="icon" href="https://sketchup-thuvien2026-th.netlify.app/assets/icons2/00.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=Cormorant+Garamond:ital,wght@1,700&display=swap">
 <style>
-:root{--bg:#0c0a10;--card:#17131d;--card2:#1f1a27;--line:#2e2738;--tx:#f4f1f7;--mu:#a9a1b4;--o:#ff6b1f;--o2:#ffb37f;--p:#9b6bff;--ok:#3ccf7a;--r:18px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--tx);font-family:'Leelawadee UI','Noto Sans Thai','Tahoma',sans-serif;line-height:1.6;padding-bottom:84px}
-img,video{display:block;max-width:100%}
-a{color:inherit}
-.wrap{max-width:560px;margin:0 auto}
-.bar{background:linear-gradient(90deg,#d9480f,var(--o));text-align:center;font-weight:800;font-size:14px;padding:9px 14px;position:sticky;top:0;z-index:20}
-.pad{padding:28px 18px}
-.blk{border-top:1px solid var(--line)}
-.tag{display:inline-block;font:700 12px/1 ui-monospace,Consolas,monospace;letter-spacing:1.5px;color:var(--o);border:1px solid var(--o);border-radius:6px;padding:5px 8px;margin-bottom:12px}
-h1{font-size:34px;line-height:1.2;font-weight:900}
-h2{font-size:25px;line-height:1.3;font-weight:900;margin-bottom:8px}
-h3{font-size:18px;font-weight:800}
-.o{color:var(--o)}
-.mu{color:var(--mu)}
-/* carousel */
-.car{position:relative;background:#000;aspect-ratio:1/1;overflow:hidden}
-.car .tr{display:flex;height:100%;transition:transform .45s ease}
-.car .sl{min-width:100%;height:100%;position:relative}
-.car .sl img{width:100%;height:100%;object-fit:cover}
-.car .cap{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(10,8,12,.82);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:10px 14px;font-weight:800;font-size:17px}
-.car .cap small{display:block;font-weight:600;font-size:13px;color:var(--mu)}
-.car .n{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.6);border-radius:20px;padding:3px 10px;font-size:13px;font-weight:700}
-.dots{display:flex;gap:6px;justify-content:center;padding:10px 0;background:#000}
-.dots button{width:8px;height:8px;border-radius:50%;border:0;background:#555;cursor:pointer}
-.dots button.on{background:var(--o);width:22px;border-radius:5px}
-.split{display:grid;grid-template-columns:1fr 1fr;height:100%}
-.split div{position:relative}
-.split img{width:100%;height:100%;object-fit:cover}
-.split span{position:absolute;top:10px;left:10px;background:var(--o);font-weight:800;font-size:13px;padding:2px 10px;border-radius:8px}
-.split div:first-child span{background:#444}
-/* price */
-.price{margin:18px;border-radius:var(--r);background:linear-gradient(160deg,#2a1d12,#16111b 60%);border:1px solid #5a3a20;padding:20px}
-.price .row{display:flex;justify-content:space-between;align-items:center}
-.chip{font:700 12px/1 ui-monospace,Consolas,monospace;border:1px solid var(--o2);color:var(--o2);border-radius:6px;padding:6px 8px}
-.chip.r{background:#e03131;border-color:#e03131;color:#fff;border-radius:20px;font-family:inherit}
-.big{font-size:72px;font-weight:900;color:var(--o2);line-height:1}
-.big small{font-size:22px;color:var(--tx);margin-left:6px}
-.chk{list-style:none;margin-top:12px}
-.chk li{padding:6px 0 6px 28px;position:relative;font-size:15px}
-.chk li:before{content:'✓';position:absolute;left:4px;color:var(--ok);font-weight:900}
-.note{font-size:12px;color:var(--mu);margin-top:8px}
-/* buttons */
-.btns{display:flex;gap:10px;margin-top:18px}
-.btn{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;font-size:17px;border-radius:14px;padding:14px;border:0;cursor:pointer}
-.btn.o{background:linear-gradient(180deg,#ff8a45,var(--o));color:#fff;box-shadow:0 8px 24px rgba(255,107,31,.3)}
-.btn.g{background:#06c755;color:#fff}
-.btn.f{background:#0a7cff;color:#fff}
-.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--tx)}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.pill{background:var(--card2);border:1px solid var(--line);border-radius:30px;padding:6px 12px;font-size:14px}
-.pill b{color:var(--o);margin-right:4px}
-/* cards */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
-.card .ic{width:44px;height:44px;border-radius:12px;background:rgba(255,107,31,.14);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:10px}
-.card p{font-size:14px;color:var(--mu)}
-.tabs{display:flex;gap:8px;overflow:auto;margin:14px -18px 0;padding:0 18px 4px}
-.tabs button{flex:none;background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:30px;padding:8px 14px;font:700 14px inherit;font-family:inherit;cursor:pointer}
-.tabs button.on{background:var(--o);border-color:var(--o)}
-.tool{margin-top:14px}
-.tool img{border-radius:14px;border:1px solid var(--line);aspect-ratio:16/10;object-fit:cover;width:100%}
-.tool h3{margin-top:12px}
-.tool p{color:var(--mu);font-size:15px}
-.pain{background:linear-gradient(160deg,#2b1410,#120d14);border:1px solid #4a2418;border-radius:var(--r);padding:20px;display:flex;gap:16px}
-.pain .num{font-size:44px;font-weight:900;color:var(--o);line-height:1}
-.vid{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);margin-top:14px;background:#000}
-.vid video{width:100%;aspect-ratio:9/16;object-fit:cover}
-.rev{display:grid;gap:10px;margin-top:14px}
-.rev .card{border-style:dashed}
-.who{display:grid;gap:10px;margin-top:14px}
-.who .card{display:flex;gap:14px;align-items:flex-start}
-.who .e{font-size:30px}
-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px;background:var(--card);border-radius:var(--r);overflow:hidden}
-th,td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{background:var(--card2);font-size:13px}
-td:last-child,th:last-child{color:var(--o2);font-weight:700}
-.ba{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;margin-top:14px;border:1px solid var(--line);user-select:none;touch-action:none}
-.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba .bf{clip-path:inset(0 50% 0 0)}
-.ba .hd{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;transform:translateX(-2px)}
-.ba .hd:after{content:'‹ ›';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#fff;color:var(--o);font-weight:900;display:flex;align-items:center;justify-content:center;border:3px solid var(--o)}
-.ba .l{position:absolute;bottom:10px;font-weight:800;font-size:13px;background:rgba(0,0,0,.65);padding:3px 10px;border-radius:8px}
-.thumbs{display:flex;gap:8px;margin-top:10px;overflow:auto}
-.thumbs button{flex:none;width:86px;border:2px solid transparent;border-radius:10px;overflow:hidden;padding:0;cursor:pointer;background:none}
-.thumbs button.on{border-color:var(--o)}
-.thumbs img{aspect-ratio:16/10;object-fit:cover}
-.steps{counter-reset:s;display:grid;gap:10px;margin-top:14px}
-.steps .card{display:flex;gap:14px}
-.steps .card:before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:var(--o);font-weight:900;display:flex;align-items:center;justify-content:center}
-dl.spec{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-dl.spec div{display:grid;grid-template-columns:130px 1fr;border-bottom:1px solid var(--line)}
-dl.spec dt{padding:11px 12px;color:var(--mu);font-size:14px;background:var(--card2)}
-dl.spec dd{padding:11px 12px;font-size:14px}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-top:10px}
-summary{padding:14px 16px;font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
-summary:after{content:'+';color:var(--o);font-size:20px}
-details[open] summary:after{content:'–'}
-details p{padding:0 16px 14px;color:var(--mu);font-size:15px}
-form{margin-top:16px;display:grid;gap:10px}
-label{font-size:14px;font-weight:700}
-input,textarea,select{width:100%;margin-top:4px;background:#0f0c13;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--tx);font:16px inherit;font-family:inherit}
-input:focus,textarea:focus,select:focus{outline:2px solid var(--o);border-color:transparent}
-.ok{display:none;background:rgba(60,207,122,.1);border:1px solid var(--ok);border-radius:14px;padding:14px;margin-top:10px}
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(12,10,16,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 12px}
-.dock .wrap{display:flex;gap:8px}
-.dock .sq{flex:none;width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:900;font-size:13px}
-.dock .btn{padding:0;height:54px}
-footer{text-align:center;color:var(--mu);font-size:13px;padding:26px 18px}
-.logo{display:inline-flex;align-items:center;gap:10px;font-weight:900}
-.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(150deg,#b07cff,#7d44ea);display:flex;align-items:center;justify-content:center;font-style:normal;color:#fff}
+/* Layout: fixed mobile shop column (max 480px) centred on a dark drafting-grid backdrop.
+   Order: promo bar > product gallery + price > buy buttons > video > features > order form > FAQ,
+   with a sticky buy bar. Black-and-brass from the plugin UI; LINE green only on LINE actions. */
+:root {
+  --back: #08090a;
+  --ink: #111315;
+  --slab: #1a1d20;
+  --line: #2c3035;
+  --paper: #f1ece2;
+  --mute: #a39f96;
+  --brass: #c9a45c;
+  --brass-hi: #ecc982;
+  --sale: #e5484d;
+  --line-green: #06c755;
+  --ok: #2bd47d;
+  --f-display: "Bai Jamjuree", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans Thai", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --f-accent: "Cormorant Garamond", Georgia, serif;
+  --gl: max(16px, env(safe-area-inset-left, 0px));
+  --gr: max(16px, env(safe-area-inset-right, 0px));
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--back);
+  background-image: linear-gradient(rgba(201,164,92,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(201,164,92,.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: var(--paper);
+  font: 400 16px/1.65 var(--f-body);
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 50; background: var(--sale); }
+img, video { max-width: 100%; display: block; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--f-display); margin: 0; line-height: 1.3; text-wrap: balance; }
+p { margin: 0; }
+.it { font-family: var(--f-accent); font-style: italic; color: var(--brass-hi); }
+
+/* ---------- the shop column ---------- */
+.shop { max-width: 480px; margin: 0 auto; background: var(--ink); min-height: 100vh; box-shadow: 0 0 0 1px var(--line), 0 0 80px rgba(0,0,0,.6); padding-bottom: 96px; overflow: hidden; }
+.pad { padding-left: var(--gl); padding-right: var(--gr); }
+.blk { padding-block: 28px; border-top: 8px solid var(--back); }
+.blk-title { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.blk-title h2 { font-size: 22px; font-weight: 700; }
+.blk-title .tag { font-family: var(--f-mono); font-size: 11px; color: var(--brass); border: 1px solid var(--brass); border-radius: 3px; padding: 1px 6px; }
+
+/* promo bar */
+.promo { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; background: var(--sale); color: #fff; text-align: center; font-weight: 600; font-size: 14px; padding-block: 8px; }
+.promo b { color: #fff3c2; }
+
+/* gallery */
+.gallery { position: relative; }
+@media (max-width: 820px) { html, body { scrollbar-width: none; -ms-overflow-style: none; } html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; width: 0; } }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.slides::-webkit-scrollbar { display: none; }
+.slides figure { flex: 0 0 100%; margin: 0; scroll-snap-align: start; aspect-ratio: 1 / 1; max-width: 100%; background: #000; position: relative; }
+.slides img { width: 100%; height: 100%; object-fit: cover; }
+.slides figure.contain img { object-fit: contain; background: #e9ebee; padding: 18px; }
+.slides figcaption { position: absolute; left: 12px; bottom: 12px; background: rgba(0,0,0,.7); font-size: 13px; padding: 3px 10px; border-radius: 4px; }
+.dots { position: absolute; right: 12px; bottom: 14px; display: flex; gap: 6px; }
+.dots button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: rgba(255,255,255,.45); cursor: pointer; }
+.dots button.on { background: var(--brass-hi); width: 20px; border-radius: 4px; }
+.count { position: absolute; right: 12px; top: 12px; background: rgba(0,0,0,.6); font-family: var(--f-mono); font-size: 12px; padding: 2px 8px; border-radius: 10px; }
+
+/* product head */
+.head { padding-block: 18px 22px; display: grid; gap: 12px; }
+.pcard { position: relative; border-radius: 16px; padding: 1.5px; overflow: hidden; isolation: isolate; }
+.pcard::before { content: ""; position: absolute; inset: -60%; z-index: -1; background: conic-gradient(from 0deg, transparent 0 55%, var(--brass-hi) 70%, #fff4d6 75%, var(--brass) 80%, transparent 92%); animation: spin 4.5s linear infinite; }
+.pcard::after { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--line); }
+.pcard-in { position: relative; border-radius: 14.5px; padding: 14px 16px 14px; background: radial-gradient(120% 90% at 0% 0%, rgba(236,201,130,.18), transparent 55%), linear-gradient(160deg, #1c1a16, #111214 70%); overflow: hidden; display: grid; gap: 6px; }
+.pcard-in::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.10), transparent); transform: skewX(-18deg); animation: sweep 3.8s ease-in-out 1.2s infinite; pointer-events: none; }
+.ptop { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pchip { font: 600 11px var(--f-mono); letter-spacing: .08em; color: #1a1408; background: linear-gradient(90deg, var(--brass), var(--brass-hi)); padding: 3px 9px; border-radius: 99px; }
+.once { margin-left: auto; color: #fff; background: var(--sale); font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 99px; box-shadow: 0 0 0 0 rgba(229,72,77,.6); animation: ping 2.2s ease-out infinite; }
+.pline { display: flex; align-items: baseline; gap: 8px; }
+.pline .num { font-family: var(--f-display); font-weight: 700; font-size: 56px; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; background: linear-gradient(100deg, #b98b3e 0%, #ecc982 30%, #fff6dc 45%, #ecc982 60%, #b98b3e 100%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 4s linear infinite; filter: drop-shadow(0 4px 18px rgba(236,201,130,.25)); }
+.pline .unit { font-family: var(--f-display); font-weight: 600; font-size: 20px; color: var(--paper); }
+.pmeta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--mute); }
+.pmeta span { white-space: normal; }
+.pcard-in { min-width: 0; }
+.htitle { font-size: 30px; font-weight: 700; line-height: 1.25; letter-spacing: -.005em; }
+.htitle .k { background: linear-gradient(90deg, var(--paper), #d9d2c3); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.htitle .yr { font-family: var(--f-accent); font-style: italic; font-weight: 600; font-size: 1.15em; color: var(--brass-hi); position: relative; padding: 0 2px; }
+.htitle .yr::after { content: ""; position: absolute; left: 0; right: 0; bottom: .08em; height: 3px; border-radius: 2px; background: linear-gradient(90deg, var(--brass), var(--brass-hi)); transform-origin: left; transform: scaleX(0); animation: grow .9s cubic-bezier(.2,.8,.2,1) .5s forwards; }
+.htitle .for { font-size: .72em; font-weight: 600; color: var(--mute); letter-spacing: .01em; }
+.hfeat { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.hfeat li { display: flex; align-items: center; gap: 10px; font-size: 15px; color: #d6d0c4; }
+.hfeat li::before { content: ""; width: 7px; height: 7px; flex: none; transform: rotate(45deg); background: var(--brass-hi); box-shadow: 0 0 10px rgba(236,201,130,.7); }
+.hfeat b { color: var(--paper); font-weight: 700; }
+.head > * { opacity: 0; transform: translateY(14px); animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards; }
+.head > *:nth-child(2) { animation-delay: .12s; } .head > *:nth-child(3) { animation-delay: .24s; } .head > *:nth-child(4) { animation-delay: .36s; } .head > *:nth-child(5) { animation-delay: .48s; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes sweep { 0% { left: -60%; } 55%, 100% { left: 130%; } }
+@keyframes shine { to { background-position: -220% 0; } }
+@keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(229,72,77,.55); } 80%, 100% { box-shadow: 0 0 0 10px rgba(229,72,77,0); } }
+@keyframes grow { to { transform: scaleX(1); } }
+@keyframes rise { to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .pcard::before, .pcard-in::after, .pline .num, .once { animation: none; } .head > * { animation: none; opacity: 1; transform: none; } .htitle .yr::after { animation: none; transform: none; } }
+.badges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.badge { background: var(--slab); border: 1px solid var(--line); border-radius: 8px; padding: 10px 6px; text-align: center; font-size: 13px; line-height: 1.35; }
+.badge b { display: block; font-family: var(--f-display); font-size: 16px; color: var(--brass-hi); }
+.btns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 10px; padding: 14px 16px; font-family: var(--f-display); font-weight: 700; font-size: 17px; text-decoration: none; cursor: pointer; text-align: center; }
+.btn-buy { background: linear-gradient(180deg, var(--brass-hi), #b98a3a); color: #1d1405; box-shadow: 0 8px 22px rgba(201,164,92,.28); }
+.btn-line { background: var(--line-green); color: #fff; }
+.btn-wide { width: 100%; font-size: 19px; padding: 16px; }
+.btn svg { width: 22px; height: 22px; flex: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+}
+
+/* video */
+.video { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #000; }
+.video video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
+
+/* feature cards */
+.feats { display: grid; gap: 14px; }
+.feat { background: var(--slab); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.feat img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; max-width: 100%; }
+.feat .plate { background: #e9ebee; padding: 14px; }
+.feat .plate img { aspect-ratio: auto; object-fit: contain; }
+.feat .txt { padding: 14px 16px 16px; display: grid; gap: 6px; }
+.feat h3 { font-size: 18px; display: flex; gap: 10px; align-items: baseline; }
+.feat h3 span { font-family: var(--f-mono); font-size: 12px; color: var(--brass); }
+.feat p { color: var(--mute); font-size: 15px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.chips span { border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; font-size: 13px; }
+
+/* before/after */
+.compare { position: relative; aspect-ratio: 960 / 819; max-width: 100%; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); user-select: none; }
+.compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.compare .after { clip-path: inset(0 0 0 var(--pos, 50%)); }
+.compare .handle { position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 2px; background: var(--brass-hi); pointer-events: none; }
+.compare .handle::after { content: "⟷"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%; background: var(--brass); color: #1a1406; display: grid; place-items: center; font-size: 18px; }
+.compare .lbl { position: absolute; top: 10px; background: rgba(0,0,0,.72); font-size: 12px; padding: 2px 8px; border-radius: 4px; }
+.compare .l { left: 10px; } .compare .r { right: 10px; color: var(--brass-hi); }
+.compare input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: ew-resize; }
+
+/* steps */
+.steps { display: grid; gap: 10px; }
+.step { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: center; background: var(--slab); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.step i { font-style: normal; width: 40px; height: 40px; border-radius: 50%; background: var(--brass); color: #1a1406; display: grid; place-items: center; font-family: var(--f-display); font-weight: 700; font-size: 18px; }
+.step b { font-family: var(--f-display); }
+.step p { color: var(--mute); font-size: 14px; }
+
+/* order form */
+.order { background: linear-gradient(180deg, rgba(201,164,92,.10), rgba(201,164,92,0) 160px); }
+.pkg { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 12px; align-items: center; border: 1px solid var(--brass); border-radius: 12px; padding: 10px 14px; background: var(--slab); cursor: pointer; }
+.pkg input { width: 20px; height: 20px; accent-color: var(--brass); margin: 0; }
+.pkg b { font-family: var(--f-display); font-size: 17px; display: block; }
+.pkg small { color: var(--mute); font-size: 13px; }
+.pkg .p { font-family: var(--f-display); font-weight: 700; font-size: 22px; color: var(--brass-hi); white-space: nowrap; text-align: right; line-height: 1.1; }
+.pkg .p small { display: block; font-family: var(--f-body); font-weight: 500; font-size: 11px; color: var(--mute); }
+.pkgs { display: grid; gap: 8px; }
+.pkg .badge { font-style: normal; font-family: var(--f-body); font-size: 11px; font-weight: 600; background: var(--sale); color: #fff; border-radius: 99px; padding: 1px 8px; margin-left: 6px; vertical-align: 2px; }
+.pkg { border-color: var(--line); }
+.pkg:has(input:checked) { border-color: var(--brass); background: linear-gradient(180deg, rgba(201,164,92,.14), rgba(201,164,92,.04)); }
+form { display: grid; gap: 14px; margin-top: 16px; }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 600; font-size: 14px; color: var(--mute); }
+.field label em { color: var(--sale); font-style: normal; }
+.field input, .field textarea { width: 100%; background: #0c0e10; border: 1px solid var(--line); border-radius: 10px; padding: 13px 14px; font-size: 16px; }
+.field input:focus, .field textarea:focus { border-color: var(--brass); outline: none; }
+.field textarea { min-height: 64px; resize: vertical; }
+.field.bad textarea { border-color: var(--sale); }
+.field .err { color: var(--sale); font-size: 13px; }
+.field.bad input { border-color: var(--sale); }
+.pay { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.pay label { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: #0c0e10; cursor: pointer; font-weight: 500; font-size: 15px; }
+.pay label:has(input:checked) { border-color: var(--brass); background: rgba(201,164,92,.1); }
+.pay input { accent-color: var(--brass); margin: 0; }
+.summary { border: 1px dashed var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; font-size: 15px; }
+.summary div { display: flex; justify-content: space-between; gap: 12px; }
+.summary .muted { color: var(--mute); }
+.summary .total { border-top: 1px solid var(--line); padding-top: 8px; font-family: var(--f-display); font-weight: 700; font-size: 20px; }
+.summary .total span:last-child { color: var(--brass-hi); }
+.note { color: var(--mute); font-size: 13px; text-align: center; }
+
+/* success */
+.done { display: grid; gap: 14px; text-align: center; }
+.done .tick { width: 64px; height: 64px; border-radius: 50%; background: var(--ok); margin: 0 auto; display: grid; place-items: center; }
+.done h3 { font-size: 22px; }
+.done pre { text-align: left; white-space: pre-wrap; background: #0c0e10; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font: 14px/1.6 var(--f-body); margin: 0; }
+.done .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.ty-code { font-size: 15px; } .ty-code b { font-family: var(--f-mono); color: var(--brass-hi); letter-spacing: .04em; }
+.ty-line { display: grid; gap: 8px; text-align: left; border: 1px solid rgba(6,199,85,.45); background: rgba(6,199,85,.08); border-radius: 12px; padding: 14px; }
+.ty-line b { font-size: 16px; } .ty-line p { margin: 0; color: var(--mute); font-size: 14px; }
+.ferr { color: #ff8a80; font-size: 14px; text-align: center; margin: 0; }
+.btn-ghost { background: transparent; border: 1px solid var(--line); color: var(--paper); }
+.lineid { font-family: var(--f-mono); color: var(--paper); }
+
+
+/* thank-you v2 */
+.ty-hero { position: relative; border-radius: 14px; overflow: hidden; min-height: 190px; display: grid; align-content: end; justify-items: center; gap: 6px; padding: 18px 14px 16px; background: #0c0e10 center/cover no-repeat; }
+.ty-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,9,10,.25) 0%, rgba(8,9,10,.82) 55%, rgba(8,9,10,.96) 100%); }
+.ty-hero > * { position: relative; }
+.ty-hero .tick { width: 58px; height: 58px; animation: typop .5s cubic-bezier(.2,1.6,.4,1) both; box-shadow: 0 0 0 8px rgba(43,212,125,.18); }
+.ty-hero h3 { font-size: 24px; margin: 4px 0 0; }
+.ty-hero .ty-code { margin: 0; }
+@keyframes typop { from { transform: scale(.3); opacity: 0; } to { transform: none; opacity: 1; } }
+.ty-stat { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; color: var(--mute); margin: 0; }
+.ty-stat i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--brass); border-top-color: transparent; animation: tyspin .8s linear infinite; flex: none; }
+.ty-stat.ok { color: var(--ok); } .ty-stat.ok i { animation: none; border: 0; background: var(--ok); }
+.ty-stat.bad { color: #ffb4a8; background: rgba(229,72,77,.12); border: 1px solid rgba(229,72,77,.5); border-radius: 10px; padding: 10px; } .ty-stat.bad i { display: none; }
+@keyframes tyspin { to { transform: rotate(360deg); } }
+.ty-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; text-align: left; counter-reset: ty; }
+.ty-steps li { counter-increment: ty; display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; background: var(--slab); border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px; font-size: 14px; color: var(--mute); }
+.ty-steps li::before { content: counter(ty); width: 30px; height: 30px; border-radius: 50%; background: var(--brass); color: #111; font-weight: 700; display: grid; place-items: center; }
+.ty-steps b { display: block; color: var(--paper); font-size: 15px; margin-bottom: 2px; }
+.ty-help { display: grid; gap: 10px; text-align: left; border: 1px solid rgba(201,164,92,.45); background: rgba(201,164,92,.07); border-radius: 12px; padding: 14px; }
+.ty-help > b { font-size: 16px; } .ty-help > p { margin: 0; color: var(--mute); font-size: 14px; }
+.ty-2btn { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; }
+.ty-2btn .btn { padding-left: 8px; padding-right: 8px; font-size: 15px; }
+.ty-demo { display: grid; gap: 8px; text-align: left; }
+.ty-demo b { font-size: 16px; } .ty-demo p { margin: 0; color: var(--mute); font-size: 14px; }
+.ty-demo video { width: 100%; border-radius: 12px; border: 1px solid var(--line); background: #000; aspect-ratio: 16/9; }
+/* faq */
+/* icon guide */
+.tb { background: var(--slab); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; overflow: hidden; }
+.tb summary { cursor: pointer; list-style: none; padding: 13px 16px; display: flex; align-items: center; gap: 10px; }
+.tb summary::-webkit-details-marker { display: none; }
+.tb summary b { font-family: var(--f-display); font-size: 17px; flex: 1; min-width: 0; }
+.tb summary small { font-family: var(--f-mono); font-size: 11px; color: var(--brass); white-space: nowrap; }
+.tb summary::after { content: "+"; color: var(--brass); font-size: 18px; }
+.tb[open] summary::after { content: "−"; }
+.tb .hint { padding: 0 16px 10px; color: var(--mute); font-size: 13px; }
+.ico-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.ico-list li { display: grid; grid-template-columns: 22px 44px 1fr; gap: 10px; align-items: start; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.ico-list li:last-child { border-bottom: 0; }
+.ico-list .n { font-family: var(--f-mono); font-size: 11px; color: var(--mute); padding-top: 13px; }
+.ico-list .ic { width: 44px; height: 44px; border-radius: 9px; background: #e9ebee; display: grid; place-items: center; }
+.ico-list .ic img { width: 38px; height: 38px; }
+.ico-list b { display: block; font-size: 15px; line-height: 1.35; }
+.ico-list p { color: var(--mute); font-size: 14px; line-height: 1.5; margin-top: 2px; }
+/* library demo */
+.lstats { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; margin-bottom: 14px; }
+.lstats div { background: var(--slab); border: 1px solid var(--line); border-radius: 10px; padding: 10px 4px; text-align: center; }
+.lstats b { display: block; font-family: var(--f-display); font-size: 18px; color: var(--brass-hi); }
+.lstats span { font-size: 12px; color: var(--mute); }
+.ltabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px 12px; padding: 0 16px; }
+.ltabs::-webkit-scrollbar { display: none; }
+.lt { flex: none; border: 1px solid var(--line); background: var(--slab); color: var(--paper); border-radius: 99px; padding: 8px 14px; font: 500 14px var(--f-body); cursor: pointer; }
+.lt small { margin-left: 6px; font-family: var(--f-mono); font-size: 11px; color: var(--mute); }
+.lt.on { background: var(--brass); border-color: var(--brass); color: #111; }
+.lt.on small { color: #3a2e14; }
+.lp { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; }
+.lp figure, .houses figure { margin: 0; background: var(--slab); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.lp img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: #fff; display: block; }
+.lp figcaption, .houses figcaption { padding: 8px 10px 10px; display: grid; gap: 2px; }
+.lp b, .houses b { font-size: 14px; line-height: 1.35; }
+.lp span, .houses span { font-family: var(--f-mono); font-size: 11px; color: var(--brass); }
+.houses small { font-size: 12px; color: var(--mute); }
+.lnote { color: var(--mute); font-size: 13px; margin: 10px 0 18px; }
+.lh { font-size: 18px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline; }
+.lh small { font: 12px var(--f-mono); color: var(--mute); }
+.houses { display: grid; grid-auto-flow: column; grid-auto-columns: 72%; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 0 16px 4px; scrollbar-width: none; }
+.houses::-webkit-scrollbar { display: none; }
+.houses figure { scroll-snap-align: start; }
+.houses img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.qr { display: grid; grid-template-columns: 104px 1fr; gap: 14px; align-items: center; background: var(--slab); border: 1px solid var(--line); border-radius: 12px; padding: 12px; text-align: left; }
+.qr img { width: 104px; height: 104px; border-radius: 8px; background: #fff; }
+.qr b { display: block; font-size: 15px; margin-bottom: 4px; }
+.qr p { color: var(--mute); font-size: 13px; }
+
+/* 16/12 ชุดเต็ม */
+.nsec { border: 1px solid var(--brass); border-radius: 14px; padding: 16px 12px; background: linear-gradient(180deg, rgba(236,201,130,.08), transparent 60%); }
+.nsec .lead { color: var(--mute); font-size: 15px; margin: -6px 0 14px; }
+.nsec h3 { font-size: 17px; margin: 18px 0 10px; display: flex; gap: 8px; align-items: center; }
+.nsec h3 i { font-style: normal; font-family: var(--f-mono); font-size: 12px; color: #111; background: var(--brass-hi); border-radius: 4px; padding: 1px 7px; }
+.ngrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.ngrid figure { margin: 0; }
+.ngrid figure.w { grid-column: 1 / -1; }
+.ngrid img, .ngrid video { width: 100%; aspect-ratio: 16 / 10; border-radius: 10px; background: #fff; object-fit: contain; display: block; border: 1px solid var(--line); }
+.ngrid img { cursor: zoom-in; }
+.ngrid figcaption { font-size: 13px; font-weight: 600; margin-top: 5px; line-height: 1.3; }
+.ngrid figcaption span { display: block; font-weight: 500; font-size: 12px; color: var(--mute); }
+.nchips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 2px; }
+.nchips b { font-size: 13px; background: #7ee2a8; color: #07301b; border-radius: 99px; padding: 3px 11px; }
+/* gallery viewer */
+.lp figure, .houses figure { cursor: pointer; transition: transform .2s ease, border-color .2s ease; }
+.lp figure:active, .houses figure:active { transform: scale(.97); }
+.lp figure:hover, .houses figure:hover { border-color: var(--brass); }
+.viewer { position: fixed; inset: 0; z-index: 60; background: var(--back); display: grid; grid-template-rows: auto 1fr auto; animation: vin .25s ease; }
+.viewer[hidden] { display: none !important; }
+@keyframes vin { from { opacity: 0; transform: translateY(16px); } }
+.v-head { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); max-width: 720px; width: 100%; margin: 0 auto; }
+.v-head div { flex: 1; min-width: 0; display: grid; }
+.v-head b { font-family: var(--f-display); font-size: 18px; }
+.v-head small { font: 12px var(--f-mono); color: var(--brass); }
+.v-x { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--slab); color: var(--paper); font-size: 16px; cursor: pointer; }
+.v-body { overflow-y: auto; overscroll-behavior: contain; padding: 12px 16px 20px; display: grid; gap: 14px; align-content: start; max-width: 720px; width: 100%; margin: 0 auto; }
+.v-body figure { margin: 0; background: #fff; border-radius: 10px; overflow: hidden; }
+.v-body img { width: 100%; height: auto; display: block; }
+.v-body figcaption { background: var(--slab); color: var(--paper); padding: 8px 12px; font-size: 13px; display: flex; justify-content: space-between; gap: 10px; }
+.v-body figcaption span { font-family: var(--f-mono); color: var(--brass); white-space: nowrap; }
+.v-foot { padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); max-width: 720px; width: 100%; margin: 0 auto; }
+body.lock { overflow: hidden; }
+/* shop products strip (Shopee-style) */
+.shop-h { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 12px; }
+.shop-h h2 { font-family: var(--f-display); font-size: 20px; margin: 0; }
+.shop-h span { font: 12px var(--f-mono); color: var(--brass); }
+.splist { display: grid; grid-auto-flow: column; grid-auto-columns: 46%; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: none; }
+.splist::-webkit-scrollbar { display: none; }
+.sp { scroll-snap-align: start; display: flex; flex-direction: column; background: var(--slab); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; color: var(--paper); text-decoration: none; transition: border-color .2s, transform .2s; }
+.sp:hover { border-color: var(--brass); }
+.sp:active { transform: scale(.97); }
+.sp-img { position: relative; aspect-ratio: 1; background: #0d0e10; }
+.sp-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sp-img i { position: absolute; top: 0; right: 0; font-style: normal; font-weight: 700; font-size: 12px; padding: 4px 8px; border-bottom-left-radius: 8px; }
+.sp-off { background: #fff1e6; color: #e8462c; }
+.sp-new { background: var(--brass); color: #1a1408; }
+.sp-b { padding: 8px 10px 10px; display: grid; gap: 4px; }
+.sp-b b { font-size: 13px; font-weight: 500; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sp-pr { margin: 0; font-weight: 700; font-size: 17px; color: #ff7a59; }
+.sp-pr s { font-weight: 400; font-size: 12px; color: var(--mute); margin-left: 4px; }
+.sp-tg { margin: 0; font-size: 11.5px; color: var(--mute); }
+@media (min-width: 640px) { .splist { grid-auto-columns: 31%; } }
+/* studio (full plugin demo) */
+.studio { position: fixed; inset: 0; z-index: 70; background: #111214; animation: vin .25s ease; }
+.studio iframe { width: 100%; height: 100%; border: 0; display: block; }
+/* demo cta under order form */
+.democta { display: grid; grid-template-columns: 1fr auto; gap: 10px 12px; align-items: center; margin-top: 16px; padding: 12px; border: 1px solid var(--brass); border-radius: 14px; background: linear-gradient(135deg, rgba(201,163,92,.14), rgba(201,163,92,.03)); color: var(--paper); text-decoration: none; position: relative; overflow: hidden; }
+.democta::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255,240,200,.18) 50%, transparent 70%); transform: translateX(-100%); animation: dcsh 3.2s ease-in-out infinite; pointer-events: none; }
+@keyframes dcsh { 60%, 100% { transform: translateX(100%); } }
+.dc-imgs { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.dc-imgs img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 8px; display: block; }
+.dc-txt { display: grid; gap: 2px; min-width: 0; }
+.dc-txt b { font-family: var(--f-display); font-size: 17px; }
+.dc-txt span { font-size: 12.5px; color: var(--mute); }
+.dc-go { background: var(--brass); color: #1a1408; font-weight: 700; font-size: 14px; padding: 9px 14px; border-radius: 999px; white-space: nowrap; }
+.democta:active { transform: scale(.98); }
+@media (prefers-reduced-motion: reduce) { .democta::after { animation: none; } }
+/* fast order */
+.jump { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 16px; border-radius: 12px; background: linear-gradient(90deg, var(--brass), var(--brass-hi)); color: #16120a; font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: 0 8px 24px rgba(201,164,92,.25); }
+.jump svg { flex: none; animation: nudge 1.4s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(3px); } }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+#order-form { gap: 12px; }
+.opt summary { cursor: pointer; list-style: none; color: var(--brass); font-size: 14px; font-weight: 600; padding: 2px 0; }
+.opt summary::-webkit-details-marker { display: none; }
+.opt[open] summary { margin-bottom: 8px; }
+.trust { list-style: none; margin: -4px 0 0; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--mute); }
+.trust li::before { content: "✓ "; color: var(--ok); font-weight: 700; }
+.bar { transition: transform .3s ease, opacity .3s ease; }
+.bar.off { transform: translate(-50%, 110%); opacity: 0; pointer-events: none; }
+[hidden] { display: none !important; }
+.faq { display: grid; gap: 8px; }
+.faq details { background: var(--slab); border: 1px solid var(--line); border-radius: 10px; }
+.faq summary { cursor: pointer; padding: 13px 16px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--brass); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding: 0 16px 14px; color: var(--mute); font-size: 15px; }
+.foot { text-align: center; color: var(--mute); font-size: 13px; padding-block: 20px; }
+
+/* sticky buy bar */
+.bar { position: fixed; left: 50%; transform: translateX(-50%); bottom: 0; z-index: 45; width: 100%; max-width: 480px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; padding: 10px var(--gr) calc(10px + env(safe-area-inset-bottom, 0px)) var(--gl); background: rgba(17,19,21,.97); border-top: 1px solid var(--line); }
+.bar .btn { padding: 13px 14px; }
+.bar .btn-line { width: 56px; padding: 0; }
+.bar .btn-buy span { font-weight: 500; font-size: 15px; opacity: .85; }
+</style>
+<style>
+.video video { aspect-ratio: 9 / 16; object-fit: contain; background: #000; }
+.feat img.full { aspect-ratio: auto; object-fit: contain; background: #fff; }
+.pages { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+.pages figure { margin: 0; background: #fff; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+.pages img { width: 100%; display: block; cursor: zoom-in; }
+.pages figcaption { font-size: 12px; color: #444; text-align: center; padding: 4px; }
+.cmp-wrap { overflow-x: auto; }
+.cmp { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.cmp th, .cmp td { padding: 9px 5px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: middle; }
+.cmp th { font-family: var(--f-display); font-size: 13px; line-height: 1.25; }
+.cmp th small { display: block; color: var(--brass-hi); font-size: 17px; font-weight: 700; margin-top: 2px; }
+.cmp td:first-child, .cmp th:first-child { text-align: left; color: var(--mute); padding-left: 0; }
+.cmp .y { color: var(--ok); font-weight: 700; }
+.cmp .n { color: var(--mute); }
+.cmp .hl { background: rgba(201,164,92,.10); }
+.mods { display: grid; gap: 8px; }
+.mods details { background: var(--slab); border: 1px solid var(--line); border-radius: 10px; }
+.mods summary { cursor: pointer; padding: 12px 14px; list-style: none; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; align-items: center; }
+.mods summary::-webkit-details-marker { display: none; }
+.mods summary i { font-style: normal; width: 34px; height: 34px; border-radius: 50%; background: var(--brass); color: #1a1406; display: grid; place-items: center; font-weight: 700; }
+.mods summary small { display: block; color: var(--mute); font-size: 12px; font-weight: 500; }
+.mods ol { margin: 0; padding: 0 14px 12px 58px; display: grid; gap: 4px; font-size: 14px; color: var(--mute); }
+.demos, .mgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.demo, .mgrid figure { margin: 0; }
+.demo video, .mgrid img { width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; background: #000; object-fit: cover; object-position: top; display: block; border: 1px solid var(--line); }
+.demo figcaption, .mgrid figcaption { font-size: 13px; font-weight: 600; margin-top: 5px; line-height: 1.3; }
+.demo figcaption span, .mgrid figcaption span { display: block; font-weight: 500; font-size: 12px; color: var(--mute); }
+.nums { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; margin-bottom: 12px; }
+.nums div { background: var(--slab); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.nums b { display: block; font-family: var(--f-display); font-size: 24px; color: var(--brass-hi); }
+.nums span { font-size: 13px; color: var(--mute); }
+.spec { width: 100%; border-collapse: collapse; font-size: 14px; }
+.spec td { padding: 9px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.spec td:first-child { color: var(--mute); width: 34%; }
+.btn-msg { background: #0084ff; color: #fff; }
+.btns .btn-msg { grid-column: 1 / -1; }
+.bar { grid-template-columns: auto auto minmax(0, 1fr); }
+.bar .btn-msg { width: 56px; padding: 0; }
+.msg-row { margin-top: 10px; }
+.ty-msg { display: grid; gap: 8px; text-align: left; border: 2px solid #0084ff; background: rgba(0,132,255,.12); border-radius: 12px; padding: 14px; margin-bottom: 10px; }
+.ty-msg b { font-size: 16px; } .ty-msg p { margin: 0; color: var(--mute); font-size: 14px; }
+.s11 { position: relative; overflow: hidden; border: 2px solid var(--ok); border-radius: 14px; padding: 16px; background: linear-gradient(160deg, rgba(31,157,85,.22), rgba(31,157,85,.04) 70%); display: grid; gap: 10px; }
+.s11 .big { display: flex; align-items: center; gap: 12px; }
+.s11 .big i { font-style: normal; flex: none; width: 58px; height: 58px; border-radius: 50%; background: var(--ok); color: #fff; display: grid; place-items: center; font-family: var(--f-display); font-weight: 800; font-size: 20px; box-shadow: 0 0 0 6px rgba(31,157,85,.2); }
+.s11 h2 { font-size: 22px; line-height: 1.25; }
+.s11 h2 em { font-style: normal; color: #7ee2a8; }
+.s11 ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.s11 li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; font-size: 15px; }
+.s11 li::before { content: "✓"; width: 22px; height: 22px; border-radius: 50%; background: rgba(31,157,85,.25); color: #7ee2a8; display: grid; place-items: center; font-weight: 700; font-size: 13px; }
+.s11 .btn { justify-self: stretch; }
+.zoom { position: fixed; inset: 0; z-index: 80; background: rgba(0,0,0,.92); display: grid; place-items: center; padding: 12px; }
+.zoom img { max-width: 100%; max-height: 100%; object-fit: contain; }
+</style>
+<style>.demo-flag { background: #fff3c2; color: #3a2c00; font-size: 13px; font-weight: 600; text-align: center; padding-block: 6px; }
+.slides figure svg { width: 100%; height: 100%; display: block; }
+.soon { border: 1px dashed var(--brass); border-radius: 12px; padding: 18px 16px; display: grid; gap: 8px; text-align: center; background: rgba(201,164,92,.06); }
+.soon b { font-family: var(--f-display); font-size: 18px; color: var(--brass-hi); }
+.soon p { color: var(--mute); font-size: 14px; }
+.demo video { aspect-ratio: 9 / 16; object-fit: cover; object-position: top; }
+.mgrid img { object-fit: contain; background: #fff; cursor: zoom-in; }
+.slides figure.contain img { padding: 10px; }
+/* banner đầu trang */
+.slides figure.banner { background: radial-gradient(120% 90% at 20% 0%, #2a2418 0%, #111315 55%, #08090a 100%); overflow: hidden; }
+.banner .bn-3d { position: absolute; left: 4%; top: 31%; width: 62%; height: auto; border-radius: 10px; border: 2px solid rgba(236,201,130,.5); box-shadow: 0 10px 30px rgba(0,0,0,.6); background: #fff; object-fit: contain; }
+.banner .bn-sheet { position: absolute; right: 4%; top: 42%; width: 54%; height: auto; border-radius: 6px; transform: rotate(3deg); box-shadow: 0 14px 34px rgba(0,0,0,.7); border: 3px solid #fff; background: #fff; object-fit: contain; }
+.banner .bn-arrow { position: absolute; left: 55%; top: 40%; font-size: 40px; color: var(--brass-hi); text-shadow: 0 2px 10px rgba(0,0,0,.8); z-index: 2; }
+.banner .bn-top { position: absolute; left: 0; right: 0; top: 4%; text-align: center; padding: 0 12px; }
+.banner .bn-chip { display: inline-block; font-family: var(--f-mono); font-size: 11px; color: var(--brass); border: 1px solid var(--brass); border-radius: 4px; padding: 1px 8px; letter-spacing: .04em; }
+.banner h2 { font-size: clamp(24px, 7.4vw, 34px); color: #fff; margin-top: 6px; line-height: 1.15; }
+.banner h2 b { color: var(--brass-hi); white-space: nowrap; }
+.banner .bn-top p { color: #d6d0c4; font-size: 14px; margin-top: 2px; }
+.banner .bn-price { position: absolute; left: 4%; bottom: 19%; display: grid; gap: 6px; z-index: 3; }
+.banner .bn-price span { background: #111315e6; border: 1px solid var(--brass); color: #f1ece2; border-radius: 10px; padding: 4px 10px; font-size: 13px; line-height: 1.2; }
+.banner .bn-price span.hot { background: var(--sale); border-color: #ff8b8e; }
+.banner .bn-price b { display: block; font-family: var(--f-display); font-size: 22px; color: #fff; }
+.banner .bn-feat { position: absolute; left: 0; right: 0; bottom: 9%; margin: 0; padding: 0 10px; list-style: none; display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.banner .bn-feat li { font-size: 12px; font-weight: 600; color: #07301b; background: #7ee2a8; border-radius: 99px; padding: 2px 10px; }
+.slides figure.vid video { width: 100%; height: 100%; object-fit: cover; background: #fff; }
+/* dải ảnh công cụ */
+.tools-sec { padding-block: 18px 6px; }
+.tools { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: thin; }
+.tools figure { flex: 0 0 62%; margin: 0; scroll-snap-align: start; background: var(--slab); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.tools img { width: 100%; height: 220px; object-fit: contain; background: #fff; cursor: zoom-in; display: block; }
+.tools figcaption { font-size: 13px; font-weight: 600; padding: 7px 10px; }
+.consult { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; margin-bottom: 14px; padding: 12px 14px; border-radius: 12px; background: rgba(6,199,85,.12); border: 1.5px solid #06c755; text-decoration: none; color: var(--paper); }
+.consult svg { width: 40px; height: 40px; color: #06c755; }
+.consult b { display: block; font-size: 15px; } .consult small { color: var(--mute); font-size: 13px; }
+.pkg .p s.was, .pmeta s { color: var(--mute); font-weight: 400; font-size: .8em; margin-right: 4px; }
+.pkg .p s.was { display: block; }
+.banner .bn-price i.off { display: inline-block; font-style: normal; font-size: 11px; font-weight: 700; background: var(--sale); color: #fff; border-radius: 4px; padding: 0 5px; margin-bottom: 2px; }
+
+.pays { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 4px; }
+.pay { display: flex; gap: 8px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--slab); cursor: pointer; font-size: 15px; }
+.pay:has(input:checked) { border-color: var(--brass); background: linear-gradient(180deg, rgba(201,164,92,.14), rgba(201,164,92,.04)); }
+.pay input { accent-color: var(--brass); width: 18px; height: 18px; margin: 0; }
+
+/* mục icon công cụ: bấm vào icon nảy */
+.tl-hint { color: var(--mute); font-size: 14px; margin: -4px 0 10px; }
+.tl-grid { display: grid; gap: 10px; }
+@media (min-width: 640px) { .tl-grid { grid-template-columns: 1fr 1fr; } }
+.tl-it { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 64px 1fr 16px; gap: 14px; align-items: center; padding: 10px 14px 10px 10px; border-radius: 16px; background: var(--slab); border: 1px solid var(--line); position: relative; overflow: hidden; -webkit-tap-highlight-color: transparent; transition: border-color .25s, transform .25s, background .25s; }
+.tl-it:hover { border-color: var(--brass); }
+.tl-it:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 2px; }
+.tl-ic { width: 64px; height: 64px; border-radius: 16px; display: grid; place-items: center; background: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+.tl-g .tl-ic { background: #15120c; }
+.tl-ic img { width: 52px; height: 52px; display: block; }
+.tl-tx b { display: block; font-family: var(--f-display); font-size: 17px; color: var(--paper); line-height: 1.25; }
+.tl-tx small { display: block; font-size: 13.5px; color: var(--mute); line-height: 1.45; margin-top: 2px; }
+.tl-go { font-style: normal; font-size: 26px; color: var(--brass); transition: transform .3s; }
+.tl-o { --c: #e8935a; } .tl-p { --c: #8b7fd6; } .tl-n { --c: #3fbf7f; } .tl-g { --c: #ecc982; }
+.tl-it::after { content: ""; position: absolute; left: 42px; top: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--c); opacity: 0; transform: translate(-50%,-50%) scale(1); pointer-events: none; }
+.tl-it.hop { border-color: var(--c); background: linear-gradient(90deg, color-mix(in srgb, var(--c) 18%, transparent), var(--slab) 70%); }
+.tl-it.hop .tl-ic { animation: tlHop .75s cubic-bezier(.28,.84,.42,1); }
+.tl-it.hop::after { animation: tlRing .7s ease-out; }
+.tl-it.hop .tl-go { transform: translateX(4px); color: var(--c); }
+.tl-it.hop .tl-tx b { color: var(--c); }
+@keyframes tlHop { 0% { transform: translateY(0) scale(1,1) } 18% { transform: translateY(0) scale(1.12,.86) } 42% { transform: translateY(-22px) scale(.92,1.1) rotate(-6deg) } 62% { transform: translateY(0) scale(1.1,.9) } 78% { transform: translateY(-6px) scale(.98,1.03) rotate(2deg) } 100% { transform: translateY(0) scale(1,1) } }
+@keyframes tlRing { 0% { opacity: .55; transform: translate(-50%,-50%) scale(1) } 100% { opacity: 0; transform: translate(-50%,-50%) scale(26) } }
+.tl-it.in-wait { opacity: 0; transform: translateY(16px); }
+.tl-it.in { animation: tlIn .55s cubic-bezier(.2,.9,.3,1.25) var(--d) both; }
+@keyframes tlIn { from { opacity: 0; transform: translateY(18px) scale(.96) } to { opacity: 1; transform: none } }
+@media (prefers-reduced-motion: reduce) { .tl-it.hop .tl-ic, .tl-it.hop::after, .tl-it.in { animation: none; } .tl-it.in-wait { opacity: 1; transform: none; } }
 </style>
 <script data-ldp-identity>window.LadiPageScript=window.LadiPageScript||{};window.LadiPageScript.runtime=Object.assign({},window.LadiPageScript.runtime||{},{"ladipage_id":"6b249c296cd25a5d1f9cff70","store_id":"67063ea72e6658001261e54a","time_zone":7,"publish_platform":"LADIPAGE"});</script></head>
 <body>
-<div class="bar">🏠 Archvault Render AI · ส่งแปลนมา ได้ภาพทุกห้อง · ไม่ใช้เครดิต</div>
-<main class="wrap">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-line" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5C6.2 2.5 1.5 6.3 1.5 11c0 4.2 3.7 7.7 8.8 8.4.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.5 6-3.5 8.2-6.1 1.5-1.6 2.3-3.3 2.3-5.2 0-4.7-4.7-8.5-10.5-8.5Z"/><path fill="#06c755" d="M7.2 13.6H5.1V9.4c0-.3-.2-.5-.5-.5s-.5.2-.5.5v4.7c0 .3.2.5.5.5h2.6c.3 0 .5-.2.5-.5s-.2-.5-.5-.5Zm1.7-4.7c-.3 0-.5.2-.5.5v4.7c0 .3.2.5.5.5s.5-.2.5-.5V9.4c0-.3-.2-.5-.5-.5Zm5.5 0c-.3 0-.5.2-.5.5v2.9l-2.4-3.2c-.1-.1-.2-.2-.4-.2-.3 0-.5.2-.5.5v4.7c0 .3.2.5.5.5s.5-.2.5-.5v-2.9l2.4 3.3c.1.1.2.2.4.2.3 0 .5-.2.5-.5V9.4c0-.3-.2-.5-.5-.5Zm4 1c.3 0 .5-.2.5-.5s-.2-.5-.5-.5h-2.6c-.3 0-.5.2-.5.5v4.7c0 .3.2.5.5.5h2.6c.3 0 .5-.2.5-.5s-.2-.5-.5-.5h-2.1v-1.3h2.1c.3 0 .5-.2.5-.5s-.2-.5-.5-.5h-2.1V9.9h2.1Z"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2M9.5 20.5h.01M17.5 20.5h.01"/></symbol>
+<symbol id="i-msg" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.4 2 2 6.1 2 11.6c0 2.9 1.2 5.4 3.2 7.1V22l3-1.7c1.2.3 2.5.5 3.8.5 5.6 0 10-4.1 10-9.6S17.6 2 12 2Zm1 12.9-2.6-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7-5.4 5.8Z"/></symbol></svg>
 
-<!-- ภาพสไลด์ -->
-<div class="car" id="car">
-  <div class="tr"></div>
-  <div class="n" id="carn">1/6</div>
+
+<div class="shop" id="top">
+  <div class="promo pad">🏠 <b>Archvault Render AI</b> · <b>ส่งแปลนมา ได้ภาพทุกห้อง</b> · ไม่ใช้เครดิต · <b>999฿</b></div>
+
+  <div class="gallery">
+    <div class="slides" id="slides">
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-th/assets/r1.jpg" alt="Archvault Render AI แปลน 2D เป็นภาพสวยทุกห้อง"><figcaption>แปลนเดียว ได้ภาพทุกห้อง</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-th/assets/plan2d.jpg" alt="แปลน 2D" loading="lazy"><figcaption>1. แปลน 2D จากลูกค้า</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-th/assets/plan.jpg" alt="แปลนลงสี" loading="lazy"><figcaption>2. ลงสีแปลน ~30 วินาที</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-th/assets/k5.jpg" alt="วาดผนังเป็นกล่องห้อง 3D" loading="lazy"><figcaption>3. วาดผนัง ได้กล่องห้อง 3D</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-th/assets/k1.jpg" alt="วางกล้องบนแปลน" loading="lazy"><figcaption>4. วางกล้องตรงไหน ได้ภาพตรงนั้น</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-th/assets/r2.jpg" alt="มุมโซฟา" loading="lazy"><figcaption>มุมโซฟา · มุม 2 จาก 5</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-th/assets/r3.jpg" alt="ห้องนอน 1" loading="lazy"><figcaption>ห้องนอน 1 · มุม 3 จาก 5</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-th/assets/r4.jpg" alt="ห้องนอนเตียงคู่" loading="lazy"><figcaption>ห้องนอนเตียงคู่ · มุม 4 จาก 5</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-th/assets/r5.jpg" alt="มุมสูง" loading="lazy"><figcaption>มุมสูง · มุม 5 จาก 5</figcaption></figure>
+    </div>
+    <span class="count" id="count">1/9</span>
+    <div class="dots" id="dots"></div>
+  </div>
+
+  <div class="head pad">
+    <div class="pcard">
+      <div class="pcard-in">
+        <div class="ptop"><span class="pchip">Render AI</span><span class="once">โอนเงิน หรือ COD</span></div>
+        <div class="pline"><span class="num" data-to="999">999</span><span class="unit">บาท</span></div>
+        <div class="pmeta"><span>✓ <s>1,998฿</s> ลด 50% · 999฿ <b>ปลั๊กอิน SketchUp + เว็บแอป ใช้คู่กันได้</b></span><span>✓ <b>เรนเดอร์ผ่าน Google Flow</b> ด้วยบัญชี Google ของคุณเอง ไม่ต้องซื้อเครดิต</span><span>✓ โอนเงิน หรือ เก็บเงินปลายทาง (COD)</span></div>
+      </div>
+    </div>
+    <h1 class="htitle"><span class="k">RENDER AI</span> เปลี่ยนแปลน 2D<br>เป็นภาพสวยทุกห้อง <span class="yr">ไม่ใช้เครดิต</span><br><span class="for">ลงสีแปลน วาดผนัง วางกล้อง แล้วกดเรนเดอร์ ได้ภาพครบทุกมุมที่วางไว้</span></h1>
+    <ul class="hfeat">
+      <li><b>~30 วินาที</b> ต่อภาพ</li>
+      <li><b>0 เครดิต</b> ใช้บัญชี Google ของคุณเอง</li>
+      <li><b>มุมกล้อง 45° / 90°</b> วางบนแปลน 2D หรือหมุน 3D</li>
+      <li><b>ไม่ต้องขึ้นโมเดล</b> ทั้งหลัง เริ่มจากแปลนรูปเดียว</li>
+    </ul>
+    <div class="btns">
+      <a class="btn btn-buy pulse" href="#order"><svg><use href="#i-cart"/></svg>สั่งซื้อเลย</a>
+      <a class="btn btn-line js-line" href="#order"><svg><use href="#i-line"/></svg>ทัก LINE</a>
+      <a class="btn btn-msg" href="https://m.me/61597449564530" target="_blank" rel="noopener"><svg><use href="#i-msg"/></svg> Messenger</a>
+    </div>
+  </div>
+
+  <section class="blk pad order" id="order">
+    <div class="blk-title"><span class="tag">A-01</span><h2>สั่งซื้อ · โอนเงิน หรือ COD</h2></div>
+    <a class="consult js-line" href="#order"><svg><use href="#i-line"/></svg><span><b>มีคำถามก่อนสั่ง? ทัก LINE ปรึกษาฟรี</b><small>ส่งรูปแปลนมาให้ทีมงานลองเรนเดอร์ให้ดูก่อนได้</small></span></a>
+    <div id="order-form-wrap">
+      <div class="pkgs">
+        <label class="pkg" for="pkg-cai">
+          <input type="radio" id="pkg-cai" name="pkg" value="cai" checked>
+          <span><b>Archvault Render AI<i class="badge">ลด 50%</i></b><small><b>ลิงก์ติดตั้ง + วิดีโอสอน · ทีมงานช่วยติดตั้งทาง LINE</b></small></span>
+          <span class="p"><s class="was">1,998฿</s>999฿</span>
+        </label>
+      </div>
+      <div class="pays" role="radiogroup" aria-label="วิธีชำระเงิน">
+        <label class="pay"><input type="radio" name="pay" value="โอนเงิน" checked><span>โอนเงิน</span></label>
+        <label class="pay"><input type="radio" name="pay" value="COD"><span>เก็บเงินปลายทาง (COD)</span></label>
+      </div>
+      <form id="order-form" novalidate>
+        <div class="two">
+          <div class="field" id="f-name">
+            <label for="o-name">ชื่อผู้รับ <em>*</em></label>
+            <input id="o-name" name="name" autocomplete="name" enterkeyhint="next" placeholder="สมชาย ใจดี">
+            <span class="err" hidden>กรอกชื่อ</span>
+          </div>
+          <div class="field" id="f-phone">
+            <label for="o-phone">เบอร์โทร <em>*</em></label>
+            <input id="o-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" enterkeyhint="next" maxlength="12" placeholder="08XXXXXXXX">
+            <span class="err" hidden>เบอร์ 9–10 หลัก</span>
+          </div>
+        </div>
+        <div class="field" id="f-addr">
+          <label for="o-addr">ที่อยู่จัดส่ง <em>*</em></label>
+          <textarea id="o-addr" name="address" autocomplete="street-address" rows="2" placeholder="บ้านเลขที่ ตำบล อำเภอ จังหวัด รหัสไปรษณีย์" enterkeyhint="done"></textarea>
+          <span class="err" hidden>กรุณากรอกที่อยู่จัดส่ง</span>
+        </div>
+        <details class="opt"><summary>+ เพิ่ม LINE ID (ไม่บังคับ)</summary>
+          <div class="field" id="f-line"><input id="o-line" name="line" autocomplete="off" placeholder="LINE ID ของคุณ"></div>
+        </details>
+        <button class="btn btn-buy btn-wide pulse" type="submit"><svg><use href="#i-cart"/></svg>ยืนยันสั่งซื้อ · <span id="buy-price">999฿</span></button>
+        <p class="ferr" id="o-err" role="alert" hidden></p>
+        <p class="note" id="buy-note"></p>
+        <ul class="trust"><li>ลิงก์ติดตั้ง + วิดีโอสอน</li><li>โอนเงิน หรือ COD</li><li>โทรยืนยันก่อนส่ง</li></ul>
+      </form>
+    </div>
+
+    <div class="done" id="done" hidden tabindex="-1">
+      <div class="ty-hero" style="background-image:url('https://toan99832000-maker.github.io/renderai-th/assets/r1.jpg')">
+        <div class="tick"><svg width="32" height="32" viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7" fill="none" stroke="#07301b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>ขอบคุณที่สั่งซื้อ!</h3>
+        <p class="ty-code">รหัสคำสั่งซื้อ <b id="ty-code">—</b></p>
+      </div>
+      <p class="ty-stat" id="ty-stat" role="status"><i></i><span>กำลังส่งคำสั่งซื้อถึงร้าน…</span></p>
+      <ol class="ty-steps">
+        <li><div><b>ทัก LINE ส่งรหัสคำสั่งซื้อ</b>ยืนยันแพ็กและวิธีชำระเงิน (โอนเงิน / COD)</div></li>
+        <li><div><b>รับลิงก์ติดตั้ง</b>โอนแล้วรับลิงก์ติดตั้งทันที + วิดีโอสอนใช้งาน · ทีมงานช่วยติดตั้งทาง LINE</div></li>
+        <li><div><b>เลือก COD ส่ง USB ถึงบ้าน</b>แจ้งเลขพัสดุให้ทาง LINE · โทรยืนยันที่เบอร์ <span id="ty-phone" class="lineid"></span></div></li>
+      </ol>
+      <div class="ty-line">
+        <b>ขั้นตอนต่อไป: ส่งรหัสคำสั่งซื้อทาง LINE</b>
+        <p>กดปุ่ม ระบบคัดลอกรายละเอียดคำสั่งซื้อให้แล้ว เพิ่มเพื่อน LINE ร้าน แล้ววาง (Paste) ส่งได้เลย</p>
+        <a class="btn btn-line btn-wide js-line-order" href="https://line.me/ti/p/B-H2JyEvBH" target="_blank" rel="noopener"><svg><use href="#i-line"/></svg>ส่งคำสั่งซื้อทาง LINE</a>
+        <div class="qr"><img src="https://toan99832000-maker.github.io/packlayout-th/media/k_qr_line.png" alt="QR LINE ร้าน" loading="lazy"><div><b>หรือสแกนเพิ่มเพื่อน LINE</b><p>เพิ่มเพื่อน LINE ร้าน</p></div></div>
+      </div>
+      <pre id="order-text"></pre>
+      <div class="row">
+        <button class="btn btn-ghost" type="button" id="copy-order">คัดลอกรายละเอียด</button>
+        <button class="btn btn-ghost" type="button" id="edit-order">สั่งซื้อเพิ่ม</button>
+      </div>
+      <div class="ty-help">
+        <b>ต้องการความช่วยเหลือ?</b>
+        <p>ติดตั้งไม่ได้ ใช้งานไม่เป็น หรือมีคำถาม ทักมาได้เลย ทีมงานช่วยจนใช้งานได้</p>
+        <div class="ty-2btn">
+          <a class="btn btn-line js-line-order" href="https://line.me/ti/p/B-H2JyEvBH" target="_blank" rel="noopener"><svg><use href="#i-line"/></svg>LINE</a>
+          <a class="btn btn-msg js-msg-order" href="https://m.me/61597449564530" target="_blank" rel="noopener"><svg><use href="#i-msg"/></svg>Messenger</a>
+        </div>
+      </div>
+      <div class="ty-demo">
+        <b>ระหว่างรอ ดูตัวอย่างการใช้งาน</b>
+        <p>แปลน 2D → วางกล้อง → ได้ภาพทุกห้อง</p>
+        <video src="https://toan99832000-maker.github.io/renderai-th/assets/demo.mp4" poster="https://toan99832000-maker.github.io/renderai-th/assets/demo.jpg" controls playsinline preload="none" style="max-width:360px;margin-inline:auto;display:block"></video>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk pad" id="new">
+    <div class="nsec">
+    <div class="blk-title"><span class="tag">NEW</span><h2>มีอะไรในโปรแกรม</h2></div>
+    <p class="lead">จากแปลนรูปเดียว ถึงภาพเรนเดอร์ครบทุกห้อง ทำได้ในโปรแกรมเดียว</p>
+    <div class="nchips"><b>ลงสีแปลน</b><b>วาดผนัง</b><b>ประตู / หน้าต่าง</b><b>วางกล้อง</b><b>45° / 90°</b><b>Google Flow</b><b>ไม่ใช้เครดิต</b></div>
+    <h3><i>01</i>ลงสีแปลน 2D ในคลิกเดียว</h3>
+    <div class="ngrid">
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/plan2d.jpg" alt="แปลน 2D" loading="lazy"><figcaption>แปลน 2D<span>แปลนเส้นที่ลูกค้าส่งมา</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/plan.jpg" alt="แปลนลงสี" loading="lazy"><figcaption>แปลนลงสี<span>พื้นไม้ เฟอร์นิเจอร์ ตำแหน่งตรงตามแบบ</span></figcaption></figure>
+    </div>
+    <h3><i>02</i>วาดผนัง ได้กล่องห้อง 3D</h3>
+    <div class="ngrid">
+      <figure class="w"><img src="https://toan99832000-maker.github.io/renderai-th/assets/k5.jpg" alt="วาดผนังตามแปลน" loading="lazy"><figcaption>วาดผนังตามแปลน<span>จับจุด บอกระยะ ใส่ประตู หน้าต่าง กระจก</span></figcaption></figure>
+    </div>
+    <h3><i>03</i>วางกล้องตรงไหน ได้ภาพตรงนั้น</h3>
+    <div class="ngrid">
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/k1.jpg" alt="กล้องที่ 1" loading="lazy"><figcaption>กล้องที่ 1<span>ห้องนั่งเล่น + ครัว</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/k2.jpg" alt="กล้องที่ 2" loading="lazy"><figcaption>กล้องที่ 2<span>มุมโซฟา</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/k3.jpg" alt="กล้องที่ 3" loading="lazy"><figcaption>กล้องที่ 3<span>ห้องนอน 1</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/k4.jpg" alt="กล้องที่ 4" loading="lazy"><figcaption>กล้องที่ 4<span>ห้องนอนเตียงคู่</span></figcaption></figure>
+    </div>
+    <h3><i>04</i>เรนเดอร์ทุกกล้องในคลิกเดียว</h3>
+    <div class="ngrid">
+      <figure class="w"><img src="https://toan99832000-maker.github.io/renderai-th/assets/r1.jpg" alt="ห้องนั่งเล่น + ครัว" loading="lazy"><figcaption>ห้องนั่งเล่น + ครัว<span>มุม 1 จาก 5 กล้อง</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/r2.jpg" alt="มุมโซฟา" loading="lazy"><figcaption>มุมโซฟา<span>มุม 2</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/r3.jpg" alt="ห้องนอน 1" loading="lazy"><figcaption>ห้องนอน 1<span>มุม 3</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/r4.jpg" alt="ห้องนอนเตียงคู่" loading="lazy"><figcaption>ห้องนอนเตียงคู่<span>มุม 4</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-th/assets/r5.jpg" alt="มุมสูง" loading="lazy"><figcaption>มุมสูง<span>มุม 5</span></figcaption></figure>
+    </div>
+    </div>
+  </section>
+
+  <section class="pad" style="margin:4px 0 14px">
+    <div class="s11">
+      <div class="big"><i>1</i><h2>ลูกค้าอยากเห็นภาพ แต่ยังไม่มีโมเดล<br><em>เริ่มจากแปลนได้เลย</em></h2></div>
+      <ul>
+        <li>ไม่ต้องขึ้นโมเดลทั้งหลัง จัดไฟ ใส่วัสดุ เป็นวันๆ</li>
+        <li>ลงสีแปลน + ภาพทุกห้อง เสนอลูกค้าได้ตั้งแต่วันแรก</li>
+        <li>เรนเดอร์ด้วยบัญชี Google ของคุณเอง ไม่ต้องซื้อเครดิต</li>
+        <li>ไม่ต้องใช้การ์ดจอแรง โน้ตบุ๊กทั่วไปก็ใช้ได้</li>
+      </ul>
+      <a class="btn btn-line btn-wide js-line" href="#order"><svg><use href="#i-line"/></svg>ส่งแปลนมาให้ลองเรนเดอร์ดูก่อน</a>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-02</span><h2>วิดีโอสาธิตการใช้งาน 2 นาที</h2></div>
+    <div class="video" style="max-width:360px;margin-inline:auto;aspect-ratio:9/16">
+      <video src="https://toan99832000-maker.github.io/renderai-th/assets/demo.mp4" poster="https://toan99832000-maker.github.io/renderai-th/assets/demo.jpg" controls playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover" aria-label="วิดีโอสาธิต Render AI"></video>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-03</span><h2>เหมาะกับใคร</h2></div>
+    <div class="steps">
+      <div class="step"><i>📐</i><div><b>นักออกแบบภายใน</b><p>เสนอไอเดียให้ลูกค้าเห็นภาพตั้งแต่วันแรกที่ได้แปลน</p></div></div>
+      <div class="step"><i>🪚</i><div><b>ผู้รับเหมาและช่างบิ้วอิน</b><p>มีภาพประกอบใบเสนอราคา ปิดงานได้ง่ายขึ้น</p></div></div>
+      <div class="step"><i>🏢</i><div><b>นายหน้าและโครงการ</b><p>ทำภาพห้องตัวอย่างจากแปลนห้องชุดได้ครบทุกมุม</p></div></div>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-04</span><h2>แบบเดิม vs Render AI</h2></div>
+    <div class="cmp-wrap"><table class="cmp">
+      <thead><tr><th></th><th>แบบเดิม</th><th class="hl">Render AI</th></tr></thead>
+      <tbody>
+        <tr><td>เริ่มจาก</td><td class="n">โมเดล 3D ทั้งหลัง</td><td class="y hl">แปลน 2D รูปเดียว</td></tr>
+        <tr><td>ลงสีแปลน</td><td class="n">ทำใน Photoshop</td><td class="y hl">✓ ~30 วินาที</td></tr>
+        <tr><td>ภาพแต่ละมุม</td><td class="n">จัดกล้อง จัดไฟเอง</td><td class="y hl">✓ วางกล้องแล้วกด</td></tr>
+        <tr><td>ค่าเรนเดอร์</td><td class="n">ซื้อเครดิต / เครื่องแรง</td><td class="y hl">✓ บัญชี Google ของคุณ</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-05</span><h2>ใช้งาน 4 ขั้นตอน</h2></div>
+    <div class="steps">
+      <div class="step"><i>1</i><div><b>ลงสีแปลน</b><p>อัปโหลดแปลน 2D เลือกมุมมองจากด้านบน กดเรนเดอร์</p></div></div>
+      <div class="step"><i>2</i><div><b>วาดผนังและประตู</b><p>คลิกตามเส้นผนัง จับจุดเหมือน AutoCAD แล้วใส่ประตูหน้าต่าง</p></div></div>
+      <div class="step"><i>3</i><div><b>วางกล้อง</b><p>ลากกล้องบนแปลน 2D หรือหมุน 3D แล้วกดวางกล้องที่มุมนี้</p></div></div>
+      <div class="step"><i>4</i><div><b>เรนเดอร์ทุกมุม</b><p>เลือกแบบไม่ใช้เครดิต กดครั้งเดียวได้ภาพครบทุกกล้อง</p></div></div>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-06</span><h2>ข้อมูลจำเพาะ</h2></div>
+    <table class="spec"><tbody>
+      <tr><td>ใช้กับ</td><td>SketchUp 2024 · 2025 และเว็บเบราว์เซอร์</td></tr>
+      <tr><td>ระบบปฏิบัติการ</td><td>Windows 10 / 11</td></tr>
+      <tr><td>เรนเดอร์</td><td>Google Flow ผ่านบัญชี Google ของคุณ (ต้องต่ออินเทอร์เน็ต)</td></tr>
+      <tr><td>ภาษา</td><td>ไทย · อังกฤษ · ลาว · เขมร · อินโดนีเซีย · ฟิลิปปินส์ · เวียดนาม</td></tr>
+      <tr><td>เข้าสู่ระบบ</td><td>ด้วยเบอร์โทรศัพท์</td></tr>
+      <tr><td>เครื่อง</td><td>ไม่ต้องใช้การ์ดจอแรง โน้ตบุ๊กทั่วไปก็ใช้ได้</td></tr>
+      <tr><td>ชำระเงิน</td><td>โอนเงิน หรือ เก็บเงินปลายทาง (COD)</td></tr>
+    </tbody></table>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-07</span><h2>สั่งซื้อง่าย 3 ขั้นตอน</h2></div>
+    <div class="steps">
+      <div class="step"><i>1</i><div><b>กรอกฟอร์มสั่งซื้อ</b><p>ชื่อ เบอร์โทร และที่อยู่จัดส่ง</p></div></div>
+      <div class="step"><i>2</i><div><b>ทีมงานติดต่อกลับ</b><p>ยืนยันทาง LINE · โอนเงินรับลิงก์ติดตั้งทันที หรือเลือก COD</p></div></div>
+      <div class="step"><i>3</i><div><b>ใช้งานได้ทันที</b><p>ติดตรงไหนทัก LINE ทีมงานช่วยดูให้</p></div></div>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-08</span><h2>คำถามที่พบบ่อย</h2></div>
+    <div class="faq">
+      <details open><summary>ต้องซื้อเครดิตเรนเดอร์ไหม</summary><p>ไม่ต้อง โปรแกรมส่งงานไปเรนเดอร์ที่ Google Flow ด้วยบัญชี Google ของคุณเอง</p></details>
+      <details><summary>ต้องมีโมเดล 3D ก่อนไหม</summary><p>ไม่ต้อง เริ่มจากรูปแปลน 2D ได้เลย โปรแกรมสร้างกล่องห้องจากผนังที่วาดให้</p></details>
+      <details><summary>ภาพที่ได้ตรงกับแปลนแค่ไหน</summary><p>ตำแหน่งผนัง ประตู และหน้าต่างมาจากที่คุณวาด ยิ่งวาดตามแปลนละเอียด ภาพยิ่งตรง</p></details>
+      <details><summary>ติดตั้งยากไหม</summary><p>รันไฟล์ติดตั้ง กรอกเบอร์โทร โปรแกรมติดตั้งเข้า SketchUp และตั้งภาษาให้เอง ถ้าติดตรงไหนทักทีมงานทาง LINE</p></details>
+      <details><summary>ชำระเงินแบบไหนได้บ้าง</summary><p>โอนเงินผ่านบัญชี หรือเลือกเก็บเงินปลายทาง (COD) รับของแล้วค่อยชำระได้</p></details>
+    </div>
+  </section>
+
+  <div class="pad" style="margin-bottom:16px"><div class="msg-row"><a class="btn btn-line btn-wide js-line" href="#order"><svg><use href="#i-line"/></svg>เพิ่มเพื่อน LINE ร้าน</a></div></div>
+  <p class="foot pad">© 2026 Archvault · Render AI</p>
 </div>
-<div class="dots" id="dots"></div>
 
-<!-- กล่องราคา -->
-<div class="price">
-  <div class="row"><span class="chip">Archvault Render AI</span><span class="chip r">โอนเงิน หรือ COD</span></div>
-  <div class="big" style="margin-top:14px"><span data-price>999</span><small>บาท</small></div>
-  <ul class="chk">
-    <li>ปลั๊กอิน SketchUp + เว็บแอป ใช้คู่กันได้</li>
-    <li>เรนเดอร์ผ่าน Google Flow ด้วยบัญชี Google ของคุณเอง ไม่ต้องซื้อเครดิต</li>
-    <li>ตัวติดตั้งกรอกเบอร์โทรครั้งเดียว ตั้งภาษาให้อัตโนมัติ</li>
-    <li>วิดีโอสอนใช้งาน + ทีมงานช่วยติดตั้งทาง LINE</li>
-  </ul>
-</div>
-
-<section class="pad">
-  <h1>เปลี่ยน<span class="o">แปลน 2D</span><br>เป็นภาพสวยทุกห้อง</h1>
-  <p class="mu" style="margin-top:10px">ไม่ต้องขึ้นโมเดลสามมิติทั้งหลัง ลงสีแปลน วาดผนัง วางกล้อง แล้วกดเรนเดอร์ ได้ภาพครบทุกมุมที่วางไว้</p>
-  <div class="pills">
-    <span class="pill"><b>~30 วิ</b>ต่อภาพ</span>
-    <span class="pill"><b>0</b>เครดิต</span>
-    <span class="pill"><b>45° / 90°</b>มุมกล้อง</span>
-    <span class="pill"><b>7</b>ภาษา</span>
-  </div>
-  <div class="btns">
-    <a class="btn o" href="#order">สั่งซื้อเลย</a>
-    <a class="btn g" href="https://line.me/ti/p/B-H2JyEvBH" target="_blank" rel="noopener">ทัก LINE</a>
-  </div>
-</section>
-
-<!-- ฟอร์มสั่งซื้อ -->
-<section class="blk pad" id="order">
-  <span class="tag">ORDER</span>
-  <h2>สั่งซื้อ · โอนเงิน หรือ COD</h2>
-  <p class="mu">ยังไม่แน่ใจ? ส่งรูปแปลนมาทาง LINE ให้ทีมงานลองเรนเดอร์ให้ดูก่อนได้</p>
-  <form id="f">
-    <label>ชื่อผู้สั่งซื้อ *<input name="name" required autocomplete="name"></label>
-    <label>เบอร์โทร *<input name="tel" required inputmode="tel" autocomplete="tel" pattern="[0-9+ \-]{9,15}"></label>
-    <label>ใช้ SketchUp เวอร์ชัน<select name="ver"><option>2025</option><option>2024</option><option>ยังไม่แน่ใจ</option></select></label>
-    <label>LINE ID (ถ้ามี)<input name="line"></label>
-    <button class="btn o" type="submit">ส่งคำสั่งซื้อทาง LINE · <span data-price>999</span>฿</button>
-    <p class="note">กดแล้วระบบจะคัดลอกข้อมูลการสั่งซื้อ และเปิด LINE ให้ส่งหาทีมงาน ข้อมูลไม่ถูกส่งไปที่อื่น</p>
-  </form>
-  <div class="ok" id="ok">คัดลอกข้อมูลแล้ว วางในแชต LINE ที่เปิดขึ้นมาได้เลย ✓</div>
-</section>
-
-<!-- เครื่องมือ -->
-<section class="blk pad" id="tools">
-  <span class="tag">TOOLS</span>
-  <h2>มีอะไรในโปรแกรม</h2>
-  <p class="mu">แตะดูทีละเครื่องมือ 👇</p>
-  <div class="tabs" id="tabs"></div>
-  <div class="tool" id="tool"></div>
-</section>
-
-<!-- ปัญหา -->
-<section class="pad">
-  <div class="pain"><div class="num">1</div><div><h3>ลูกค้าอยากเห็นภาพ แต่ยังไม่มีโมเดล</h3><p class="mu">เดิมต้องขึ้นโมเดลทั้งหลัง จัดไฟ ใส่วัสดุ กว่าจะได้ภาพแรกก็หลายวัน ตอนนี้เริ่มจากแปลนที่ลูกค้าส่งมาได้เลย</p></div></div>
-</section>
-
-<!-- วิดีโอ -->
-<section class="blk pad">
-  <span class="tag">DEMO</span>
-  <h2>ดูการใช้งานจริง 2 นาที</h2>
-  <div class="vid"><video src="https://toan99832000-maker.github.io/renderai-th/assets/demo.mp4" poster="https://toan99832000-maker.github.io/renderai-th/assets/demo.jpg" controls playsinline preload="none"></video></div>
-</section>
-
-<!-- รีวิว -->
-<!-- เหมาะกับใคร -->
-<section class="blk pad">
-  <span class="tag">FOR WHO</span>
-  <h2>เหมาะกับใคร</h2>
-  <div class="who">
-    <div class="card"><span class="e">📐</span><div><h3>นักออกแบบภายใน</h3><p>เสนอไอเดียให้ลูกค้าเห็นภาพตั้งแต่วันแรกที่ได้แปลน</p></div></div>
-    <div class="card"><span class="e">🪚</span><div><h3>ผู้รับเหมาและช่างบิ้วอิน</h3><p>มีภาพประกอบใบเสนอราคา ปิดงานได้ง่ายขึ้น</p></div></div>
-    <div class="card"><span class="e">🏢</span><div><h3>นายหน้าและโครงการ</h3><p>ทำภาพห้องตัวอย่างจากแปลนห้องชุดได้ครบทุกมุม</p></div></div>
-  </div>
-</section>
-
-<!-- เปรียบเทียบ -->
-<section class="blk pad">
-  <span class="tag">COMPARE</span>
-  <h2>แบบเดิม vs Archvault Render AI</h2>
-  <table>
-    <tr><th></th><th>แบบเดิม</th><th>Render AI</th></tr>
-    <tr><td>เริ่มจาก</td><td>โมเดล 3D ทั้งหลัง</td><td>แปลน 2D รูปเดียว</td></tr>
-    <tr><td>ลงสีแปลน</td><td>ทำใน Photoshop</td><td>~30 วินาที</td></tr>
-    <tr><td>ภาพแต่ละมุม</td><td>จัดกล้อง จัดไฟเอง</td><td>วางกล้องบนแปลนแล้วกด</td></tr>
-    <tr><td>ค่าเรนเดอร์</td><td>ซื้อเครดิต / เครื่องแรง</td><td>บัญชี Google ของคุณเอง</td></tr>
-  </table>
-</section>
-
-<!-- ก่อน / หลัง -->
-<section class="blk pad">
-  <span class="tag">BEFORE / AFTER</span>
-  <h2>วางกล้องตรงไหน ได้ภาพตรงนั้น</h2>
-  <p class="mu">ลากเส้นกลางเพื่อเทียบภาพก่อนและหลังเรนเดอร์</p>
-  <div class="ba" id="ba">
-    <img id="baA" alt="ภาพหลังเรนเดอร์">
-    <img id="baB" class="bf" alt="ภาพก่อนเรนเดอร์ (กล่อง 3D จากแปลน)">
-    <div class="hd" id="bah"></div>
-    <span class="l" style="left:10px">ก่อน</span><span class="l" style="right:10px;color:var(--o2)">หลังเรนเดอร์</span>
-  </div>
-  <div class="thumbs" id="bat"></div>
-</section>
-
-<!-- ขั้นตอน -->
-<section class="blk pad">
-  <span class="tag">HOW TO</span>
-  <h2>ใช้งาน 4 ขั้นตอน</h2>
-  <div class="steps">
-    <div class="card"><div><h3>ลงสีแปลน</h3><p class="mu">อัปโหลดแปลน 2D เลือกมุมมองจากด้านบน กดเรนเดอร์</p></div></div>
-    <div class="card"><div><h3>วาดผนังและประตู</h3><p class="mu">คลิกตามเส้นผนัง จับจุดเหมือน AutoCAD แล้วใส่ประตูหน้าต่าง</p></div></div>
-    <div class="card"><div><h3>วางกล้อง</h3><p class="mu">ลากกล้องบนแปลน 2D หรือหมุน 3D แล้วกดวางกล้องที่มุมนี้</p></div></div>
-    <div class="card"><div><h3>เรนเดอร์ทุกมุม</h3><p class="mu">เลือกแบบไม่ใช้เครดิต กดครั้งเดียวได้ภาพครบทุกกล้อง</p></div></div>
-  </div>
-</section>
-
-<!-- สเปก -->
-<section class="blk pad">
-  <span class="tag">SPEC</span>
-  <h2>ข้อมูลจำเพาะ</h2>
-  <dl class="spec">
-    <div><dt>ใช้กับ</dt><dd>SketchUp 2024 · 2025 และเว็บเบราว์เซอร์</dd></div>
-    <div><dt>ระบบ</dt><dd>Windows 10 / 11</dd></div>
-    <div><dt>เรนเดอร์</dt><dd>Google Flow ผ่านบัญชี Google ของคุณ (ต้องต่ออินเทอร์เน็ต)</dd></div>
-    <div><dt>ภาษา</dt><dd>ไทย · อังกฤษ · ลาว · เขมร · อินโดนีเซีย · ฟิลิปปินส์ · เวียดนาม</dd></div>
-    <div><dt>เข้าสู่ระบบ</dt><dd>ด้วยเบอร์โทรศัพท์</dd></div>
-    <div><dt>เครื่อง</dt><dd>ไม่ต้องใช้การ์ดจอแรง โน้ตบุ๊กทั่วไปก็ใช้ได้</dd></div>
-  </dl>
-</section>
-
-<!-- คำถาม -->
-<section class="blk pad">
-  <span class="tag">FAQ</span>
-  <h2>คำถามที่พบบ่อย</h2>
-  <details><summary>ต้องซื้อเครดิตเรนเดอร์ไหม</summary><p>ไม่ต้อง โปรแกรมส่งงานไปเรนเดอร์ที่ Google Flow ด้วยบัญชี Google ของคุณเอง</p></details>
-  <details><summary>ต้องมีโมเดล 3D ก่อนไหม</summary><p>ไม่ต้อง เริ่มจากรูปแปลน 2D ได้เลย โปรแกรมสร้างกล่องห้องจากผนังที่วาดให้</p></details>
-  <details><summary>ภาพที่ได้ตรงกับแปลนแค่ไหน</summary><p>ตำแหน่งผนัง ประตู และหน้าต่างมาจากที่คุณวาด ยิ่งวาดตามแปลนละเอียด ภาพยิ่งตรง</p></details>
-  <details><summary>ติดตั้งยากไหม</summary><p>รันไฟล์ติดตั้ง กรอกเบอร์โทร โปรแกรมติดตั้งเข้า SketchUp และตั้งภาษาให้เอง ถ้าติดตรงไหนทักทีมงานทาง LINE</p></details>
-</section>
-
-<footer><span class="logo"><i>A</i>Archvault Render AI</span><p style="margin-top:8px">© 2026 Archvault · ทัก LINE ได้ทุกวัน</p></footer>
-</main>
-
-<div class="dock"><div class="wrap">
-  <a class="sq" style="background:#06c755" href="https://line.me/ti/p/B-H2JyEvBH" target="_blank" rel="noopener" aria-label="LINE">LINE</a>
-  <a class="sq" style="background:#0a7cff" href="https://m.me/61597449564530" target="_blank" rel="noopener" aria-label="Messenger">MSG</a>
-  <a class="btn o" href="#order">🛒 สั่งซื้อ · <span data-price>999</span>฿</a>
-</div></div>
+<nav class="bar" aria-label="สั่งซื้อ">
+  <a class="btn btn-line js-line" href="#order" aria-label="ทัก LINE"><svg><use href="#i-line"/></svg></a>
+  <a class="btn btn-msg" href="https://m.me/61597449564530" target="_blank" rel="noopener" aria-label="Messenger"><svg><use href="#i-msg"/></svg></a>
+  <a class="btn btn-buy" href="#order"><svg><use href="#i-cart"/></svg>สั่งซื้อ <span>· 999฿</span></a>
+</nav>
 
 <script>
-const A='https://toan99832000-maker.github.io/renderai-th/assets/';
-const ROOMS=['ห้องนั่งเล่น + ครัว','มุมโซฟา','ห้องนอน 1','ห้องนอนเตียงคู่','มุมสูง'];
-// สไลด์
-const SL=[
-  {split:['plan2d.jpg','plan.jpg'],t:'แปลน 2D → แปลนลงสี',s:'ประมาณ 30 วินาที'},
-  ...ROOMS.map((r,i)=>({img:`r${i+1}.jpg`,t:r,s:`มุม ${i+1} จาก 5 กล้องบนแปลนเดียวกัน`}))
-];
-const tr=document.querySelector('#car .tr'),dots=document.querySelector('#dots');
-SL.forEach((s,i)=>{
-  const d=document.createElement('div');d.className='sl';
-  d.innerHTML=(s.split?`<div class="split"><div><img src="${A+s.split[0]}" alt="แปลน 2D"><span>ก่อน</span></div><div><img src="${A+s.split[1]}" alt="แปลนลงสี"><span>หลัง</span></div></div>`:`<img src="${A+s.img}" alt="${s.t}" loading="lazy">`)+`<div class="cap">${s.t}<small>${s.s}</small></div>`;
-  tr.append(d);
-  const b=document.createElement('button');b.setAttribute('aria-label','รูปที่ '+(i+1));b.onclick=()=>go(i);dots.append(b);
-});
-let ci=0,timer;
-function go(i){ci=(i+SL.length)%SL.length;tr.style.transform=`translateX(-${ci*100}%)`;[...dots.children].forEach((b,j)=>b.classList.toggle('on',j===ci));document.querySelector('#carn').textContent=`${ci+1}/${SL.length}`;clearInterval(timer);timer=setInterval(()=>go(ci+1),3500)}
-go(0);
-let sx=null;const car=document.querySelector('#car');
-car.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
-car.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(ci+(dx<0?1:-1));sx=null});
-// เครื่องมือ
-const TOOLS=[
-  {n:'ลงสีแปลน',img:'plan.jpg',t:'แปลน 2D เป็นแปลนลงสี',p:'อัปโหลดแปลนเส้น เลือกมองตรงจากด้านบน ได้แปลนลงสีพื้นไม้ เฟอร์นิเจอร์ ตำแหน่งตรงตามแบบเดิม'},
-  {n:'วาดผนัง',img:'k5.jpg',t:'วาดผนัง ได้กล่องห้อง 3D',p:'คลิกตามแนวผนังบนแปลน มีจับจุดและบอกระยะ ใส่ประตู หน้าต่าง กระจก แล้วสลับดู 3D ได้ทันที'},
-  {n:'วางกล้อง',img:'k1.jpg',t:'วางกล้องบน 2D หรือ 3D',p:'ลากกล้องไปตรงจุดที่อยากได้ภาพ ปรับมุมกล้อง 45° หรือ 90° หรือหมุน 3D แล้วกดวางกล้องที่มุมนี้'},
-  {n:'เรนเดอร์',img:'r2.jpg',t:'เรนเดอร์ทุกกล้องในคลิกเดียว',p:'เลือกแบบไม่ใช้เครดิต โปรแกรมส่งงานไป Google Flow ในบัญชีของคุณ ได้ภาพทุกมุมกลับมาในโปรแกรม'},
-];
-const tabs=document.querySelector('#tabs'),tool=document.querySelector('#tool');
-TOOLS.forEach((x,i)=>{const b=document.createElement('button');b.textContent=x.n;b.onclick=()=>tsel(i);tabs.append(b)});
-function tsel(i){[...tabs.children].forEach((b,j)=>b.classList.toggle('on',j===i));const x=TOOLS[i];tool.innerHTML=`<img src="${A+x.img}" alt="${x.t}"><h3>${x.t}</h3><p>${x.p}</p>`}
-tsel(0);
-// ก่อน / หลัง
-const ba=document.querySelector('#ba'),bA=document.querySelector('#baA'),bB=document.querySelector('#baB'),bh=document.querySelector('#bah'),bt=document.querySelector('#bat');
-function bsel(i){bA.src=`${A}r${i+1}.jpg`;bB.src=`${A}k${i+1}.jpg`;[...bt.children].forEach((b,j)=>b.classList.toggle('on',j===i))}
-ROOMS.forEach((r,i)=>{const b=document.createElement('button');b.innerHTML=`<img src="${A}r${i+1}.jpg" alt="${r}">`;b.onclick=()=>bsel(i);bt.append(b)});
-bsel(0);
-function setp(x){const r=ba.getBoundingClientRect();const p=Math.min(100,Math.max(0,(x-r.left)/r.width*100));bB.style.clipPath=`inset(0 ${100-p}% 0 0)`;bh.style.left=p+'%'}
-let dn=false;ba.addEventListener('pointerdown',e=>{dn=true;ba.setPointerCapture(e.pointerId);setp(e.clientX)});
-ba.addEventListener('pointermove',e=>dn&&setp(e.clientX));ba.addEventListener('pointerup',()=>dn=false);
-// สั่งซื้อ: คัดลอกข้อความแล้วเปิด LINE (ไม่มีเซิร์ฟเวอร์)
-document.querySelector('#f').addEventListener('submit',async e=>{
-  e.preventDefault();const f=new FormData(e.target);
-  const msg=`สั่งซื้อ Archvault Render AI\nชื่อ: ${f.get('name')}\nเบอร์: ${f.get('tel')}\nSketchUp: ${f.get('ver')}\nLINE ID: ${f.get('line')||'-'}`;
-  try{await navigator.clipboard.writeText(msg)}catch{}
-  document.querySelector('#ok').style.display='block';
-  window.open('https://line.me/ti/p/B-H2JyEvBH','_blank','noopener');
-});
+  const LINE_URL = "https://line.me/ti/p/B-H2JyEvBH";
+  (function () {
+    const addUrl = LINE_URL;
+    document.querySelectorAll(".js-lineid").forEach((el) => { const a = document.createElement("a"); a.href = addUrl; a.target = "_blank"; a.rel = "noopener"; a.textContent = "เพิ่มเพื่อน LINE ร้าน"; a.className = el.className; el.replaceWith(a); });
+    document.querySelectorAll(".js-line").forEach((a) => { a.href = addUrl; a.target = "_blank"; a.rel = "noopener"; });
+    const fmt = (n) => n.toLocaleString("en-US");
+
+    // price count-up
+    const pn = document.querySelector(".pline .num");
+    let counting = false;
+    if (pn && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      counting = true;
+      const to = +pn.dataset.to, t0 = performance.now() + 350, d = 1100;
+      const tick = (t) => { if (!counting) return; const k = Math.min(1, Math.max(0, (t - t0) / d)); const e = 1 - Math.pow(1 - k, 3); pn.textContent = fmt(Math.round(to * e)); if (k < 1) requestAnimationFrame(tick); else counting = false; };
+      pn.textContent = "0"; requestAnimationFrame(tick);
+    }
+
+    // gallery dots + counter
+    const slides = document.getElementById("slides");
+    const n = slides.children.length;
+    const dots = document.getElementById("dots");
+    const count = document.getElementById("count");
+    for (let i = 0; i < n; i++) {
+      const b = document.createElement("button");
+      b.type = "button"; b.setAttribute("aria-label", "รูปที่ " + (i + 1));
+      b.addEventListener("click", () => slides.scrollTo({ left: i * slides.clientWidth, behavior: "smooth" }));
+      dots.appendChild(b);
+    }
+    const sync = () => {
+      const i = Math.round(slides.scrollLeft / slides.clientWidth);
+      [...dots.children].forEach((d, k) => d.classList.toggle("on", k === i));
+      count.textContent = (i + 1) + "/" + n;
+    };
+    slides.addEventListener("scroll", () => requestAnimationFrame(sync));
+    sync();
+
+    // tap a book page / slide to zoom
+    document.addEventListener("click", (e) => {
+      const img = e.target.closest(".pages img, .feat img.full, #slides figure.contain img, .mgrid img, .tools img, .ngrid img");
+      if (!img) return;
+      const box = document.createElement("div"); box.className = "zoom"; box.setAttribute("role", "dialog");
+      const im = document.createElement("img"); im.src = img.src; im.alt = img.alt; box.append(im);
+      box.addEventListener("click", () => box.remove()); document.body.append(box);
+    });
+    addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".zoom").forEach((z) => z.remove()); });
+
+    // lesson clips: play while on screen, tap to pause / play
+    const demos = [...document.querySelectorAll(".demo video, .ngrid video")];
+    const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: 0.6 }) : null;
+    demos.forEach((dv) => { if (io) io.observe(dv); dv.addEventListener("click", () => (dv.paused ? dv.play().catch(() => {}) : dv.pause())); });
+
+    // hide sticky bar while the order form is on screen
+    const bar = document.querySelector(".bar"), ord = document.getElementById("order");
+    if (bar && ord && "IntersectionObserver" in window) new IntersectionObserver(([e]) => bar.classList.toggle("off", e.isIntersecting), { threshold: 0.15 }).observe(ord);
+
+
+    // mục icon: bấm nảy, cuộn tới thì hiện lần lượt
+    const tls = [...document.querySelectorAll(".tl-it")];
+    tls.forEach((b) => b.addEventListener("click", () => { b.classList.remove("hop"); void b.offsetWidth; b.classList.add("hop"); }));
+    tls.forEach((b) => b.addEventListener("animationend", (e) => { if (e.animationName === "tlHop") setTimeout(() => b.classList.remove("hop"), 900); }));
+    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      tls.forEach((b) => b.classList.add("in-wait"));
+      const tio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.remove("in-wait"); e.target.classList.add("in"); tio.unobserve(e.target); } }), { threshold: 0.2 });
+      tls.forEach((b) => tio.observe(b));
+    }
+    // order form
+    const form = document.getElementById("order-form");
+    const wrap = document.getElementById("order-form-wrap");
+    const done = document.getElementById("done");
+    const pre = document.getElementById("order-text");
+    const v = (id) => document.getElementById(id).value.trim();
+    const mark = (fid, bad) => { const f = document.getElementById(fid); f.classList.toggle("bad", bad); f.querySelector(".err").hidden = !bad; };
+    let orderText = "";
+    const P = { cai: { name: "Archvault Render AI (ลิงก์ติดตั้ง + วิดีโอสอน)", price: 999, note: "โอนเงินรับลิงก์ติดตั้งทันที · COD ส่ง USB ถึงบ้าน", sheet: "Render AI 999" } };
+    const pay = () => (document.querySelector('input[name="pay"]:checked') || {}).value || "โอนเงิน";
+    const pkg = () => document.querySelector('input[name="pkg"]:checked').value;
+    const syncPkg = () => {
+      const k = P[pkg()];
+      document.getElementById("buy-price").textContent = fmt(k.price) + "฿";
+      document.getElementById("buy-note").textContent = k.note + " · ชำระ: " + pay();
+      if (pn) { counting = false; pn.dataset.to = k.price; pn.textContent = fmt(k.price); }
+    };
+    document.querySelectorAll('input[name="pkg"], input[name="pay"]').forEach((r) => r.addEventListener("change", syncPkg)); syncPkg();
+
+    // Google Sheet of the shop (same Apps Script as plu-th). Combo orders are marked apart: form "th_combo", code prefix "CB".
+    // Apps Script must list "th_combo" in FORM_CHI_SHEET (sheet only, no Pancake / warehouse) BEFORE this page goes live.
+    // Đơn về Google Sheet của shop (Apps Script chung). Dùng form "th_combo" (chỉ ghi Sheet, không đẩy kho);
+    // sản phẩm ghi "Archvault Render AI", mã đơn RA.... Sheet từ chối / lỗi mạng -> chuyển khách sang LINE.
+    const ORDER_URL = "https://script.google.com/macros/s/AKfycbzFThYR0IfaI0ce9Ah2GzJ_jc6KAIssOIetWWCTaairn4va_eZaPBfCY0kY4Mr7UCqG/exec";
+    const UTM = (() => { const q = new URLSearchParams(location.search); return { source: (q.get("utm_source") || (q.get("fbclid") ? "facebook" : q.get("ttclid") ? "tiktok" : "")).slice(0, 60), campaign: (q.get("utm_campaign") || "").slice(0, 100) }; })();
+    const errEl = document.getElementById("o-err");
+    const submitBtn = form.querySelector('button[type="submit"]');
+    let sending = false;
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (sending) return;
+      errEl.hidden = true;
+      const name = v("o-name"), phone = v("o-phone").replace(/[^0-9+]/g, ""), line = v("o-line");
+      const addr = v("o-addr");
+      const badName = !name, badPhone = !/^\+?\d{9,12}$/.test(phone), badAddr = addr.length < 10;
+      mark("f-name", badName); mark("f-phone", badPhone); mark("f-addr", badAddr);
+      if (badName || badPhone || badAddr) {
+        document.querySelector(".field.bad input, .field.bad textarea").focus();
+        return;
+      }
+      const k = pkg(), K = P[k];
+      let code = "RA" + Date.now().toString(36).toUpperCase().slice(-6);
+      const order = { code, product: K.name, qty: 1, price: K.price, total: K.price, currency: "THB",
+        name, phone, address: addr, note: ["RENDER AI", K.sheet, "Thanh toan: " + (pay() === "COD" ? "COD" : "chuyen khoan"), line ? "LINE: " + line : ""].filter(Boolean).join(" · "),
+        form: "th_combo", source: UTM.source, campaign: UTM.campaign, lang: "th", created_at: new Date().toISOString() };
+      sending = true;
+      // Hiện trang cảm ơn NGAY, gửi Sheet chạy nền (Apps Script mất ~10s).
+      const render = (c) => {
+        orderText = ["รหัสคำสั่งซื้อ: " + c, "แพ็ก: " + K.name, "ราคา: " + fmt(K.price) + " บาท", "ชำระ: " + pay(), "ชื่อ: " + name, "โทร: " + phone,
+          line ? "LINE ID: " + line : "", "ที่อยู่จัดส่ง: " + addr].filter(Boolean).join(String.fromCharCode(10));
+        pre.textContent = orderText;
+        document.getElementById("ty-code").textContent = c;
+        document.querySelectorAll(".js-msg-order").forEach((x) => { x.href = "https://m.me/61597449564530?text=" + encodeURIComponent(orderText); });
+        document.querySelectorAll(".js-line-order").forEach((x) => { x.href = LINE_URL; });
+      };
+      render(code);
+      document.getElementById("ty-phone").textContent = phone;
+      setStat("wait", "กำลังส่งคำสั่งซื้อถึงร้าน…");
+      if (window.fbq) {
+        fbq("track", "CompleteRegistration", { value: K.price, currency: "THB", content_name: order.product, status: true }, { eventID: code });
+        fbq("track", "Purchase", { value: K.price, currency: "THB", content_name: order.product }, { eventID: code + "-p" });
+      }
+      form.reset(); syncPkg();
+      wrap.hidden = true; done.hidden = false;
+      document.getElementById("order").scrollIntoView({ behavior: "smooth", block: "start" });
+      done.focus({ preventScroll: true });
+      sending = false;
+      keepOrder(order);
+      const out = await sendOrder(order);
+      if (out && out.ok) {
+        dropOrder(order.code);
+        if (out.code && out.code !== code) render(out.code);
+        setStat("ok", "ร้านได้รับคำสั่งซื้อแล้ว");
+      } else {
+        setStat("bad", "ยังส่งคำสั่งซื้อไม่สำเร็จ กรุณากด \"ส่งคำสั่งซื้อทาง LINE\" ด้านล่าง เพื่อยืนยันกับร้าน");
+      }
+    });
+
+    // gửi đơn: timeout 25s, thử lại 1 lần; đơn chưa gửi được giữ trong máy khách, mở trang lại tự gửi tiếp
+    function setStat(kind, text) { const st = document.getElementById("ty-stat"); st.className = "ty-stat" + (kind === "wait" ? "" : " " + kind); st.querySelector("span").textContent = text; }
+    async function postOnce(order) {
+      const ac = "AbortController" in window ? new AbortController() : null;
+      const t = ac ? setTimeout(() => ac.abort(), 25000) : 0;
+      try {
+        const res = await fetch(ORDER_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(order), keepalive: true, signal: ac ? ac.signal : undefined });
+        return await res.json();
+      } catch (err) { return null; } finally { clearTimeout(t); }
+    }
+    async function sendOrder(order) {
+      if (!ORDER_URL) return null;
+      let out = await postOnce(order);
+      if (!out) { await new Promise((r) => setTimeout(r, 1500)); out = await postOnce(order); }
+      return out;
+    }
+    const PKEY = "plo_pending";
+    const readP = () => { try { return JSON.parse(localStorage.getItem(PKEY) || "[]"); } catch (err) { return []; } };
+    const writeP = (a) => { try { a.length ? localStorage.setItem(PKEY, JSON.stringify(a)) : localStorage.removeItem(PKEY); } catch (err) {} };
+    function keepOrder(o) { writeP(readP().filter((x) => x.code !== o.code).concat(o).slice(-5)); }
+    function dropOrder(c) { writeP(readP().filter((x) => x.code !== c)); }
+    readP().forEach(async (o) => { const out = await postOnce(o); if (out && out.ok) dropOrder(o.code); });
+
+    if (window.fbq) fbq("track", "ViewContent", { content_name: "Render AI", value: 999, currency: "THB" });
+    let fbIC = false;
+    form.addEventListener("focusin", () => { if (!fbIC && window.fbq) { fbIC = true; fbq("track", "InitiateCheckout", { content_name: "Render AI", value: P[pkg()].price, currency: "THB" }); } });
+    document.addEventListener("click", (e) => { const a = e.target.closest('a[href*="line.me"], a[href*="m.me/"]'); if (a && window.fbq) fbq("track", "Contact", { content_name: a.href.includes("m.me/") ? "Messenger" : "LINE" }); });
+
+    document.querySelectorAll(".js-msg-order").forEach((a) => a.addEventListener("click", () => { try { navigator.clipboard.writeText(orderText); } catch (err) {} }));
+    document.querySelectorAll(".js-line-order").forEach((a) => a.addEventListener("click", () => { try { navigator.clipboard.writeText(orderText); } catch (err) {} }));
+    document.getElementById("edit-order").addEventListener("click", () => { done.hidden = true; wrap.hidden = false; });
+    const copyBtn = document.getElementById("copy-order");
+    copyBtn.addEventListener("click", () => {
+      const ok = () => { copyBtn.textContent = "คัดลอกแล้ว"; setTimeout(() => (copyBtn.textContent = "คัดลอกรายละเอียด"), 1800); };
+      const fb = () => { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copyBtn.textContent = "กด Ctrl+C"; };
+      try { navigator.clipboard.writeText(orderText).then(ok, fb); } catch (err) { fb(); }
+    });
+  })();
 </script>
-<script src="/ladihtml.sdk.min.js" data-ldp-runtime></script>
 </body>
 </html>
